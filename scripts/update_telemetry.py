@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Syncs live GitHub telemetry into 90s Analog CRT dark/light SVG strips."""
+"""Syncs live GitHub telemetry into kinetic 90s Analog CRT SVG strips."""
 import json
 import os
 import urllib.request
@@ -28,10 +28,17 @@ def render_telemetry(mode: str, repos_count: int, followers: int, top_langs: lis
     return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 104" width="1200" height="104" role="img" aria-label="GitHub Telemetry">
   <style><![CDATA[
     .mono {{ font-family: ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Menlo, monospace; font-variant-numeric: tabular-nums; }}
+    @media (prefers-reduced-motion: reduce) {{ animate {{ display: none; }} }}
   ]]></style>
   <rect width="1200" height="104" rx="12" fill="{wall}"/>
   <rect x="24" y="12" width="1152" height="80" rx="6" fill="{bezel}" stroke="{border}" stroke-width="2"/>
   <rect x="34" y="20" width="1132" height="64" rx="4" fill="{screen}" stroke="{border}" stroke-width="1"/>
+
+  <!-- Sweeping Sync Scanner Line -->
+  <line x1="34" y1="22" x2="180" y2="22" stroke="{accent}" stroke-width="2">
+    <animate attributeName="x1" values="34;1020;34" dur="6s" repeatCount="indefinite"/>
+    <animate attributeName="x2" values="180;1166;180" dur="6s" repeatCount="indefinite"/>
+  </line>
 
   <text x="58" y="44" class="mono" font-size="10" fill="{muted}" letter-spacing="1.4">REPOSITORIES</text>
   <text x="58" y="68" class="mono" font-weight="700" font-size="16" fill="{ink}">{repos_count:02d}</text>
@@ -42,6 +49,9 @@ def render_telemetry(mode: str, repos_count: int, followers: int, top_langs: lis
   <text x="450" y="44" class="mono" font-size="10" fill="{muted}" letter-spacing="1.4">PRIMARY STACK</text>
   <text x="450" y="68" class="mono" font-weight="700" font-size="14" fill="{accent}">{lang_str}</text>
 
+  <circle cx="1056" cy="40" r="3" fill="{accent}">
+    <animate attributeName="opacity" values="1;0.25;1" dur="1.8s" repeatCount="indefinite"/>
+  </circle>
   <text x="1142" y="44" text-anchor="end" class="mono" font-size="10" fill="{muted}" letter-spacing="1.4">SYNCED UTC</text>
   <text x="1142" y="68" text-anchor="end" class="mono" font-size="13" fill="{ink}">{updated_at}</text>
 </svg>"""

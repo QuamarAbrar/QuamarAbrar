@@ -3,14 +3,20 @@
     .display { font-family: 'Archivo Black', 'Impact', -apple-system, BlinkMacSystemFont, sans-serif; letter-spacing: -0.03em; }
     .serif { font-family: Georgia, 'Times New Roman', serif; font-style: italic; }
     .mono { font-family: ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Menlo, monospace; font-variant-numeric: tabular-nums; }
-    @keyframes settle { from { opacity: 0.96; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
+    @keyframes settle { from { opacity: 0.96; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
     .s1 { animation: settle 0.8s cubic-bezier(0.16, 1, 0.3, 1) both; }
-    @media (prefers-reduced-motion: reduce) { .s1 { animation: none !important; opacity: 1 !important; transform: none !important; } }
+    .s2 { animation: settle 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.1s both; }
+    @media (prefers-reduced-motion: reduce) {
+      .s1, .s2 { animation: none !important; opacity: 1 !important; transform: none !important; }
+      animate, animateTransform { display: none; }
+    }
   ]]></style>
 
   <defs>
     <radialGradient id="lamp-glow-l" cx="84%" cy="55%" r="48%">
-      <stop offset="0%" stop-color="#F29F3D" stop-opacity="0.22"/>
+      <stop offset="0%" stop-color="#F29F3D" stop-opacity="0.24">
+        <animate attributeName="stop-opacity" values="0.18;0.3;0.18" dur="5s" repeatCount="indefinite"/>
+      </stop>
       <stop offset="100%" stop-color="#DCE1E8" stop-opacity="0"/>
     </radialGradient>
     <linearGradient id="lava-grad-l" x1="0%" y1="0%" x2="0%" y2="100%">
@@ -18,9 +24,20 @@
       <stop offset="55%" stop-color="#FF6B4A"/>
       <stop offset="100%" stop-color="#FFBE3D"/>
     </linearGradient>
+    <linearGradient id="beam-sweep-l" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#18181A" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#D9482B" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#18181A" stop-opacity="0"/>
+    </linearGradient>
     <pattern id="crt-scan-l" width="4" height="4" patternUnits="userSpaceOnUse">
       <line x1="0" y1="0" x2="4" y2="0" stroke="#18181A" stroke-width="0.7" opacity="0.09"/>
     </pattern>
+    <clipPath id="crt-clip-l">
+      <rect x="82" y="74" width="608" height="278" rx="4"/>
+    </clipPath>
+    <clipPath id="lava-clip-l">
+      <polygon points="34,38 62,38 76,220 20,220"/>
+    </clipPath>
     <filter id="grain-l" x="0%" y="0%" width="100%" height="100%">
       <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" stitchTiles="stitch"/>
       <feColorMatrix type="saturate" values="0"/>
@@ -39,30 +56,51 @@
     <rect x="82" y="74" width="608" height="278" rx="4" fill="#F2EFE8"/>
     <rect x="82" y="74" width="608" height="278" rx="4" fill="url(#crt-scan-l)"/>
 
-    <text x="108" y="106" class="mono" font-size="11" fill="#5A5852" letter-spacing="1.4">CH-03 // BENGALURU, IN · QUAMARABRAR.XYZ</text>
+    <g clip-path="url(#crt-clip-l)">
+      <rect x="82" y="40" width="608" height="44" fill="url(#beam-sweep-l)">
+        <animate attributeName="y" values="30;356" dur="4.2s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+
+    <circle cx="114" cy="102" r="3.5" fill="#D9482B">
+      <animate attributeName="opacity" values="1;0.25;1" dur="1.6s" repeatCount="indefinite"/>
+    </circle>
+    <text x="126" y="106" class="mono" font-size="11" fill="#5A5852" letter-spacing="1.4">CH-03 // BENGALURU, IN · QUAMARABRAR.XYZ</text>
     <line x1="108" y1="118" x2="664" y2="118" stroke="#18181A" stroke-opacity="0.18" stroke-width="1"/>
 
-    <text x="106" y="196" class="display" font-weight="900" font-size="74" fill="#18181A">QUAMAR</text>
-    <text x="106" y="264" class="display" font-weight="900" font-size="74" fill="#18181A">ABRAR</text>
-    <text x="394" y="256" class="serif" font-size="30" fill="#D9482B">Design Engineer</text>
+    <g class="s2">
+      <text x="106" y="196" class="display" font-weight="900" font-size="74" fill="#18181A">QUAMAR</text>
+      <text x="106" y="264" class="display" font-weight="900" font-size="74" fill="#18181A">ABRAR</text>
+      <text x="394" y="256" class="serif" font-size="30" fill="#D9482B">Design Engineer</text>
+    </g>
 
     <line x1="108" y1="292" x2="664" y2="292" stroke="#18181A" stroke-opacity="0.18" stroke-width="1"/>
     <text x="108" y="320" class="mono" font-size="12.5" fill="#18181A">Founding Member @ Lireons  ·  UI/UX Designer @ PhysicsWallah</text>
+    <rect x="572" y="309" width="7" height="13" fill="#D9482B">
+      <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
+    </rect>
 
     <circle cx="620" cy="376" r="4" fill="#B5AFA2" stroke="#857E71" stroke-width="1"/>
     <circle cx="640" cy="376" r="4" fill="#B5AFA2" stroke="#857E71" stroke-width="1"/>
     <circle cx="660" cy="376" r="4" fill="#B5AFA2" stroke="#857E71" stroke-width="1"/>
-    <circle cx="682" cy="376" r="3.5" fill="#57C96B"/>
+    <circle cx="682" cy="376" r="3.5" fill="#57C96B">
+      <animate attributeName="opacity" values="1;0.45;1" dur="2.4s" repeatCount="indefinite"/>
+    </circle>
   </g>
 
   <rect x="780" y="54" width="224" height="270" fill="#141518" stroke="#A79F90" stroke-width="1.5"/>
-  <line x1="780" y1="196" x2="866" y2="182" stroke="#EAE6DF" stroke-width="2.5"/>
-  <polygon points="914,174 1004,158 1004,164 916,178" fill="#FF3B5C"/>
-  <polygon points="916,178 1004,164 1004,170 918,182" fill="#FF9F1C"/>
-  <polygon points="918,182 1004,170 1004,176 920,186" fill="#F5E642"/>
-  <polygon points="920,186 1004,176 1004,182 922,190" fill="#2CEAA3"/>
-  <polygon points="922,190 1004,182 1004,188 924,194" fill="#38BDF8"/>
-  <polygon points="924,194 1004,188 1004,194 926,198" fill="#A855F7"/>
+  <line x1="780" y1="196" x2="866" y2="182" stroke="#EAE6DF" stroke-width="2.5" stroke-dasharray="18 6">
+    <animate attributeName="stroke-dashoffset" values="24;0" dur="1.4s" repeatCount="indefinite"/>
+  </line>
+  <g>
+    <animate attributeName="opacity" values="0.78;1;0.78" dur="3.2s" repeatCount="indefinite"/>
+    <polygon points="914,174 1004,158 1004,164 916,178" fill="#FF3B5C"/>
+    <polygon points="916,178 1004,164 1004,170 918,182" fill="#FF9F1C"/>
+    <polygon points="918,182 1004,170 1004,176 920,186" fill="#F5E642"/>
+    <polygon points="920,186 1004,176 1004,182 922,190" fill="#2CEAA3"/>
+    <polygon points="922,190 1004,182 1004,188 924,194" fill="#38BDF8"/>
+    <polygon points="924,194 1004,188 1004,194 926,198" fill="#A855F7"/>
+  </g>
   <polygon points="892,134 852,210 932,210" fill="#141518" stroke="#EAE6DF" stroke-width="1.8"/>
   <text x="892" y="294" text-anchor="middle" class="mono" font-size="9.5" fill="#9A9EA6" letter-spacing="1.6">ANALOG // PRISM</text>
 
@@ -70,12 +108,17 @@
     <polygon points="22,250 74,250 86,290 10,290" fill="#8C9199"/>
     <polygon points="38,14 58,14 62,38 34,38" fill="#8C9199"/>
     <polygon points="34,38 62,38 76,220 20,220" fill="url(#lava-grad-l)" opacity="0.92"/>
+    <g clip-path="url(#lava-clip-l)">
+      <ellipse cx="48" cy="186" rx="15" ry="20" fill="#FFE066" opacity="0.88">
+        <animate attributeName="cy" values="196;94;196" dur="7s" repeatCount="indefinite"/>
+      </ellipse>
+      <ellipse cx="40" cy="84" rx="10" ry="13" fill="#FF3B5C" opacity="0.85">
+        <animate attributeName="cy" values="84;180;84" dur="8.5s" repeatCount="indefinite"/>
+      </ellipse>
+      <ellipse cx="56" cy="145" rx="8" ry="11" fill="#FFB703" opacity="0.82">
+        <animate attributeName="cy" values="145;68;145" dur="5.8s" repeatCount="indefinite"/>
+      </ellipse>
+    </g>
     <polygon points="20,220 76,220 74,250 22,250" fill="#7D828A"/>
-    <ellipse cx="48" cy="186" rx="14" ry="18" fill="#FFE066" opacity="0.85">
-      <animate attributeName="cy" values="186;110;186" dur="9s" repeatCount="indefinite"/>
-    </ellipse>
-    <ellipse cx="42" cy="96" rx="9" ry="12" fill="#FF3B5C" opacity="0.8">
-      <animate attributeName="cy" values="96;168;96" dur="11s" repeatCount="indefinite"/>
-    </ellipse>
   </g>
 </svg>
