@@ -80,10 +80,10 @@
     <text x="-236" y="14" class="mono" font-size="11" fill="#4A4842">UI/UX Designer · Hick's Law IA · HUNTER AI (10% Gate)</text>
 
     <!-- Dancing VU Meter -->
-    <rect x="172" y="-34" width="5" height="16" fill="#D9482B"><animate attributeName="height" values="4;20;4" dur="0.7s" repeatCount="indefinite"/></rect>
-    <rect x="181" y="-40" width="5" height="22" fill="#D9482B"><animate attributeName="height" values="18;6;18" dur="0.55s" repeatCount="indefinite"/></rect>
-    <rect x="190" y="-36" width="5" height="18" fill="#18181A"><animate attributeName="height" values="6;22;6" dur="0.8s" repeatCount="indefinite"/></rect>
-    <rect x="199" y="-38" width="5" height="20" fill="#18181A"><animate attributeName="height" values="16;5;16" dur="0.65s" repeatCount="indefinite"/></rect>
+    <rect x="112" y="-34" width="5" height="16" fill="#D9482B"><animate attributeName="height" values="4;20;4" dur="0.7s" repeatCount="indefinite"/></rect>
+    <rect x="121" y="-40" width="5" height="22" fill="#D9482B"><animate attributeName="height" values="18;6;18" dur="0.55s" repeatCount="indefinite"/></rect>
+    <rect x="130" y="-36" width="5" height="18" fill="#18181A"><animate attributeName="height" values="6;22;6" dur="0.8s" repeatCount="indefinite"/></rect>
+    <rect x="139" y="-38" width="5" height="20" fill="#18181A"><animate attributeName="height" values="16;5;16" dur="0.65s" repeatCount="indefinite"/></rect>
     <text x="236" y="-26" text-anchor="end" class="mono" font-size="10" fill="#5A5852">PWSKILLS ↗</text>
 
     <!-- Tape Window & Rotating Spools -->
