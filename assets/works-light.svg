@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-label="Selected Works: Lireons, PW Scout, and MasterVisuals">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-label="Selected Works: Lireons, PW Job Space, and MasterVisuals">
   <style>
     .sans { font-family: 'Plus Jakarta Sans', 'Manrope', system-ui, -apple-system, sans-serif; }
     .serif { font-family: 'Instrument Serif', 'Cormorant Garamond', Georgia, serif; }
@@ -46,10 +46,10 @@
 
   <line x1="60" y1="168" x2="1140" y2="168" stroke="#D0C9BE" stroke-width="1"/>
 
-  <!-- Row 02: PW Scout -->
+  <!-- Row 02: PW Job Space -->
   <g class="rise">
     <text x="60" y="216" fill="#A84B2B" font-size="13" class="mono">02</text>
-    <text x="116" y="222" fill="#1C1B1A" font-size="34" font-weight="800" letter-spacing="-1" class="sans">PW Scout</text>
+    <text x="116" y="222" fill="#1C1B1A" font-size="34" font-weight="800" letter-spacing="-1" class="sans">PW Job Space</text>
     <text x="116" y="252" fill="#6F6A63" font-size="20" font-style="italic" class="serif">UI/UX Designer · PhysicsWallah</text>
 
     <text x="520" y="216" fill="#1C1B1A" font-size="13.5" class="sans">Hick's Law flows, HUNTER AI viva (10% gate) &amp; salary-tiered routing.</text>

@@ -7,7 +7,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/works-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/works-light.svg">
-  <img alt="Selected Systems: Lireons, PW Scout, and MasterVisuals" src="./assets/works-dark.svg" width="100%">
+  <img alt="Selected Systems: Lireons, PW Job Space, and MasterVisuals" src="./assets/works-dark.svg" width="100%">
 </picture>
 
 <picture>
@@ -18,5 +18,5 @@
 
 - **Portfolio:** [quamarabrar.xyz](https://quamarabrar.xyz)
 - **Lireons:** [lireons.com](https://lireons.com) — Founding Member & Design Engineer (direct Razorpay checkout, custom domains with automated SSL, in-lesson code runner, creator-first take-rates)
-- **PhysicsWallah (PW Scout):** UI/UX Designer — Information architecture, Excalidraw user flows, wireframes, and UX copywriting grounded in Hick's Law & cognitive load theory (zero-friction search, public vs. curated tracks, HUNTER AI viva with 10% gate, salary-tiered routing, and diagnostic [pwskills.com](https://pwskills.com) recovery loops)
+- **PhysicsWallah (PW Job Space):** UI/UX Designer — Information architecture, Excalidraw user flows, wireframes, and UX copywriting grounded in Hick's Law & cognitive load theory (zero-friction search, public vs. curated tracks, HUNTER AI viva with 10% gate, salary-tiered routing, and diagnostic [pwskills.com](https://pwskills.com) recovery loops)
 - **MasterVisuals:** [github.com/QuamarAbrar/MasterVisuals](https://github.com/QuamarAbrar/MasterVisuals) — `npx skills add QuamarAbrar/MasterVisuals`

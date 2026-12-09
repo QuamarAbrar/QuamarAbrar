@@ -125,7 +125,7 @@ def build_hero(mode: str, t: dict[str, str]) -> str:
 
 def build_works(mode: str, t: dict[str, str]) -> str:
     """Asymmetric 3-Row Editorial Index List separated only by 1px hairlines (zero cards)."""
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-label="Selected Works: Lireons, PW Scout, and MasterVisuals">
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-label="Selected Works: Lireons, PW Job Space, and MasterVisuals">
   <style>
     .sans {{ font-family: {FONT_SANS}; }}
     .serif {{ font-family: {FONT_SERIF}; }}
@@ -170,10 +170,10 @@ def build_works(mode: str, t: dict[str, str]) -> str:
 
   <line x1="60" y1="168" x2="1140" y2="168" stroke="{t['hairline']}" stroke-width="1"/>
 
-  <!-- Row 02: PW Scout -->
+  <!-- Row 02: PW Job Space -->
   <g class="rise">
     <text x="60" y="216" fill="{t['accent']}" font-size="13" class="mono">02</text>
-    <text x="116" y="222" fill="{t['ink']}" font-size="34" font-weight="800" letter-spacing="-1" class="sans">PW Scout</text>
+    <text x="116" y="222" fill="{t['ink']}" font-size="34" font-weight="800" letter-spacing="-1" class="sans">PW Job Space</text>
     <text x="116" y="252" fill="{t['ink_muted']}" font-size="20" font-style="italic" class="serif">UI/UX Designer · PhysicsWallah</text>
 
     <text x="520" y="216" fill="{t['ink']}" font-size="13.5" class="sans">Hick's Law flows, HUNTER AI viva (10% gate) &amp; salary-tiered routing.</text>
