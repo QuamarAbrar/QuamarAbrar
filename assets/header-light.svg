@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-label="Quamar Abrar — Design Engineer and Information Architect">
+  <style><![CDATA[
+    .mono { font-family: ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Menlo, monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; letter-spacing: -0.03em; }
+    .serif { font-family: Georgia, 'Times New Roman', serif; font-style: italic; font-weight: 400; }
+    @keyframes settle { from { opacity: 0.96; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
+    .f1 { animation: settle 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.05s both; }
+    .f2 { animation: settle 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.15s both; }
+    @media (prefers-reduced-motion: reduce) { .f1, .f2 { animation: none !important; opacity: 1 !important; transform: none !important; } }
+  ]]></style>
+  <rect width="1200" height="280" fill="#F7F6F2"/>
+  <line x1="0" y1="0.5" x2="1200" y2="0.5" stroke="#E2DFD7"/>
+  <line x1="0" y1="54" x2="1200" y2="54" stroke="#E2DFD7"/>
+  <line x1="0" y1="279.5" x2="1200" y2="279.5" stroke="#E2DFD7"/>
+
+  <g class="f1">
+    <text x="0" y="34" class="mono" font-family="monospace" font-size="11.5" fill="#181817" letter-spacing="2">QUAMAR ABRAR</text>
+    <text x="1200" y="34" class="mono" font-family="monospace" font-size="11" fill="#6E6B64" text-anchor="end" letter-spacing="1.6">BENGALURU  •  QUAMARABRAR.XYZ</text>
+  </g>
+
+  <g class="f2">
+    <text x="0" y="132" class="sans" font-family="sans-serif" font-weight="600" font-size="40" fill="#181817">Design Engineer &amp; Information Architect —</text>
+    <text x="0" y="180" class="serif" font-family="serif" font-style="italic" font-size="42" fill="#8C734B">building calm, high-precision commerce and learning software.</text>
+    <text x="0" y="236" class="mono" font-family="monospace" font-size="12" fill="#6E6B64">Founding Member @ Lireons  •  UI/UX &amp; Frontend Systems @ PhysicsWallah  •  Author of MasterVisuals</text>
+  </g>
+</svg>

@@ -1,39 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 156" width="1200" height="156" role="img" aria-label="Live GitHub Telemetry for QuamarAbrar">
-  <style>
-    .serif { font-family: 'Instrument Serif', 'Cormorant Garamond', Georgia, serif; font-variant-numeric: tabular-nums; }
-    .mono { font-family: 'IBM Plex Mono', 'JetBrains Mono', ui-monospace, monospace; font-variant-numeric: tabular-nums; }
-    @media (prefers-reduced-motion: reduce) {
-      animate { display: none; }
-    }
-  </style>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 74" width="1200" height="74" role="img" aria-label="GitHub Telemetry">
+  <style><![CDATA[
+    .mono { font-family: ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Menlo, monospace; font-variant-numeric: tabular-nums; }
+  ]]></style>
+  <rect width="1200" height="74" fill="#0E0F12"/>
+  <line x1="0" y1="0.5" x2="1200" y2="0.5" stroke="#1F2128"/>
+  <line x1="0" y1="73.5" x2="1200" y2="73.5" stroke="#1F2128"/>
 
-  <defs>
-    <filter id="grain-tel-dark" x="0%" y="0%" width="100%" height="100%">
-      <feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="3" stitchTiles="stitch"/>
-      <feColorMatrix type="saturate" values="0"/>
-    </filter>
-  </defs>
+  <text x="0" y="28" class="mono" font-family="monospace" font-size="10" fill="#8A8D96" letter-spacing="1.6">REPOSITORIES</text>
+  <text x="0" y="54" class="mono" font-family="monospace" font-size="15" font-weight="bold" fill="#F2F0EB">30</text>
 
-  <rect width="1200" height="156" fill="#0D0D12"/>
-  <rect width="1200" height="156" filter="url(#grain-tel-dark)" opacity="0.035"/>
+  <text x="220" y="28" class="mono" font-family="monospace" font-size="10" fill="#8A8D96" letter-spacing="1.6">FOLLOWERS</text>
+  <text x="220" y="54" class="mono" font-family="monospace" font-size="15" font-weight="bold" fill="#F2F0EB">05</text>
 
-  <text x="60" y="34" fill="#9A9AA6" font-size="11" letter-spacing="1.6" class="mono">GITHUB TELEMETRY · SYNCED 2026-12-09 21:54 UTC</text>
-  <circle cx="1136" cy="30" r="3" fill="#C9A84C">
-    <animate attributeName="opacity" values="1;0.3;1" dur="2.8s" repeatCount="indefinite"/>
-  </circle>
+  <text x="440" y="28" class="mono" font-family="monospace" font-size="10" fill="#8A8D96" letter-spacing="1.6">PRIMARY LANGUAGES</text>
+  <text x="440" y="54" class="mono" font-family="monospace" font-size="13.5" fill="#C5A86F">TypeScript  •  Python  •  HTML  •  JavaScript</text>
 
-  <text x="60" y="68" fill="#9A9AA6" font-size="11" class="mono">Repositories</text>
-  <text x="60" y="114" fill="#FAF8F5" font-size="44" font-style="italic" class="serif">30</text>
-
-  <text x="270" y="68" fill="#9A9AA6" font-size="11" class="mono">Followers</text>
-  <text x="270" y="114" fill="#FAF8F5" font-size="44" font-style="italic" class="serif">05</text>
-
-  <text x="480" y="68" fill="#9A9AA6" font-size="11" class="mono">Stars</text>
-  <text x="480" y="114" fill="#C9A84C" font-size="44" font-style="italic" class="serif">00</text>
-
-  <text x="760" y="68" fill="#9A9AA6" font-size="11" class="mono">Primary Languages</text>
-  <text x="760" y="92" fill="#FAF8F5" font-size="13" class="mono">TypeScript 65% · Python 18% · HTML 18%</text>
-  <rect x="760" y="106" width="246" height="3" fill="#C9A84C"/><rect x="1006" y="106" width="67" height="3" fill="#E07A5F"/><rect x="1073" y="106" width="67" height="3" fill="#454354"/>
-
-  <line x1="60" y1="140" x2="1140" y2="140" stroke="#25242E" stroke-width="1"/>
+  <text x="1200" y="28" class="mono" font-family="monospace" font-size="10" fill="#8A8D96" text-anchor="end" letter-spacing="1.6">UPDATED UTC</text>
+  <text x="1200" y="54" class="mono" font-family="monospace" font-size="13" fill="#F2F0EB" text-anchor="end">2026-12-09 22:31</text>
 </svg>
