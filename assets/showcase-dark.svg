@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 460" width="1200" height="460" role="img" aria-label="Quamar Abrar — Orbital Work Showcase">
+  <style><![CDATA[
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Plus Jakarta Sans', 'Inter', 'Helvetica Neue', sans-serif; }
+    .mono { font-family: ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Menlo, monospace; font-variant-numeric: tabular-nums; }
+    @keyframes floatSlow {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-5px); }
+    }
+    .fl-1 { animation: floatSlow 6s ease-in-out infinite; }
+    .fl-2 { animation: floatSlow 7.5s ease-in-out 0.8s infinite; }
+    @media (prefers-reduced-motion: reduce) { .fl-1, .fl-2 { animation: none !important; } }
+  ]]></style>
+
+  <defs>
+    <radialGradient id="petrol-glow" cx="35%" cy="45%" r="60%">
+      <stop offset="0%" stop-color="#13384F" stop-opacity="0.65"/>
+      <stop offset="55%" stop-color="#091724" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#060B11" stop-opacity="1"/>
+    </radialGradient>
+    <pattern id="scan-s-d" width="4" height="4" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="4" y2="0" stroke="#DCEEFF" stroke-width="0.6" opacity="0.045"/>
+    </pattern>
+    <linearGradient id="mv-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E1B4B"/>
+      <stop offset="50%" stop-color="#312E81"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="pw-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F2942"/>
+      <stop offset="100%" stop-color="#0EA5E9" stop-opacity="0.45"/>
+    </linearGradient>
+    <linearGradient id="lir-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#09141C"/>
+      <stop offset="100%" stop-color="#113247"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="460" rx="14" fill="url(#petrol-glow)"/>
+  <rect width="1200" height="460" rx="14" fill="url(#scan-s-d)"/>
+  <rect x="1" y="1" width="1198" height="458" rx="13" fill="none" stroke="#DCEEFF" stroke-opacity="0.16" stroke-width="1"/>
+
+  <!-- Top-Left & Bottom-Right Micro Telemetry -->
+  <text x="128" y="80" class="mono" font-size="11" fill="#8FAAC0" letter-spacing="1.6">BENGALURU · IN</text>
+  <text x="1072" y="388" text-anchor="end" class="mono" font-size="11" fill="#8FAAC0" letter-spacing="1.6">03 SYSTEMS</text>
+
+  <!-- Sweeping Orbital Arc of Floating Work Plates (Small/Faded Left -> Crisp/Luminous Right) -->
+  <!-- Plate 1 (Farthest, smallest) -->
+  <g opacity="0.20">
+    <rect x="200" y="170" width="64" height="36" rx="2" fill="#1C3346" stroke="#7BA4C4" stroke-width="0.6"/>
+  </g>
+  <!-- Plate 2 -->
+  <g opacity="0.28">
+    <rect x="232" y="142" width="72" height="40" rx="2" fill="#213D54" stroke="#7BA4C4" stroke-width="0.6"/>
+  </g>
+  <!-- Plate 3 -->
+  <g opacity="0.38">
+    <rect x="276" y="114" width="80" height="44" rx="2" fill="#2A4A64" stroke="#9EC4DF" stroke-width="0.7"/>
+    <line x1="286" y1="130" x2="334" y2="130" stroke="#DCEEFF" stroke-width="2" opacity="0.5"/>
+  </g>
+  <!-- Plate 4 -->
+  <g opacity="0.48">
+    <rect x="336" y="90" width="90" height="50" rx="2" fill="#1E3548" stroke="#9EC4DF" stroke-width="0.7"/>
+    <text x="346" y="114" class="mono" font-size="7" fill="#DCEEFF" opacity="0.7">HICK'S LAW</text>
+  </g>
+  <!-- Plate 5 -->
+  <g opacity="0.58">
+    <rect x="424" y="72" width="98" height="54" rx="2" fill="#162A3A" stroke="#9EC4DF" stroke-width="0.7"/>
+    <text x="434" y="96" class="mono" font-size="7.5" fill="#7DD3FC">OKLCH</text>
+  </g>
+  <!-- Plate 6 -->
+  <g opacity="0.70">
+    <rect x="530" y="60" width="110" height="60" rx="3" fill="#122433" stroke="#9EC4DF" stroke-width="0.8"/>
+    <text x="542" y="86" class="mono" font-size="8" fill="#EDF4FA">RAZORPAY</text>
+    <text x="542" y="100" class="mono" font-size="7" fill="#22D3EE">T+0 SETTLE</text>
+  </g>
+  <!-- Plate 7 -->
+  <g opacity="0.82">
+    <rect x="656" y="64" width="122" height="66" rx="3" fill="#182C3D" stroke="#BAE6FD" stroke-opacity="0.35" stroke-width="0.8"/>
+    <text x="670" y="92" class="sans" font-weight="600" font-size="11" fill="#EDF4FA">HUNTER AI</text>
+    <text x="670" y="108" class="mono" font-size="7.5" fill="#38BDF8">10% VIVA GATE</text>
+  </g>
+  <!-- Plate 8 (Right Top) -->
+  <g class="fl-2" opacity="0.92">
+    <rect x="794" y="88" width="136" height="74" rx="4" fill="#10202E" stroke="#BAE6FD" stroke-opacity="0.4" stroke-width="1"/>
+    <text x="810" y="118" class="sans" font-weight="600" font-size="12" fill="#EDF4FA">Auto SSL</text>
+    <text x="810" y="136" class="mono" font-size="8" fill="#7DD3FC">CUSTOM DOMAINS</text>
+  </g>
+  <!-- Plate 9 (PW Job Space) -->
+  <g class="fl-1" opacity="0.96">
+    <rect x="876" y="146" width="152" height="82" rx="4" fill="url(#pw-grad)" stroke="#BAE6FD" stroke-opacity="0.5" stroke-width="1"/>
+    <text x="894" y="180" class="sans" font-weight="600" font-size="14" fill="#EDF4FA">PW Job Space</text>
+    <text x="894" y="200" class="mono" font-size="8.5" fill="#BAE6FD">UI/UX · PHYSICSWALLAH</text>
+  </g>
+  <!-- Plate 10 (MasterVisuals) -->
+  <g class="fl-2">
+    <rect x="916" y="206" width="164" height="88" rx="4" fill="url(#mv-grad)" stroke="#C7D2FE" stroke-opacity="0.55" stroke-width="1"/>
+    <text x="936" y="246" class="sans" font-weight="700" font-size="16" fill="#EDF4FA">MasterVisuals</text>
+    <text x="936" y="266" class="mono" font-size="8.5" fill="#A5B4FC">SKILL v3.2 · 80-RULE QA</text>
+  </g>
+  <!-- Plate 11 (Lireons Focal Plate Bottom-Right) -->
+  <g class="fl-1">
+    <rect x="660" y="346" width="210" height="96" rx="4" fill="url(#lir-grad)" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="1"/>
+    <text x="682" y="388" class="sans" font-weight="700" font-size="22" letter-spacing="-0.6" fill="#EDF4FA">LIREONS.</text>
+    <text x="682" y="410" class="mono" font-size="9" fill="#22D3EE">CREATOR ACADEMY INFRA</text>
+  </g>
+
+  <!-- Center Editorial Focus -->
+  <text x="600" y="182" text-anchor="middle" class="sans" font-weight="400" font-size="14" fill="#B8D0E0">Design Engineer &amp; UI/UX Architect crafting</text>
+  <text x="600" y="232" text-anchor="middle" class="sans" font-weight="400" font-size="52" letter-spacing="-1.8" fill="#EDF4FA">high-craft systems</text>
+  <text x="600" y="266" text-anchor="middle" class="sans" font-weight="400" font-size="12.5" fill="#8FAAC0">Founding Member at Lireons · UI/UX Designer at PhysicsWallah.</text>
+  <text x="600" y="284" text-anchor="middle" class="sans" font-weight="400" font-size="12.5" fill="#8FAAC0">Creator commerce, cognitive IA &amp; open-source visual tooling.</text>
+
+  <!-- Center Cobalt Pill CTA -->
+  <rect x="520" y="308" width="160" height="36" rx="18" fill="#1D6FE8"/>
+  <text x="600" y="330" text-anchor="middle" class="mono" font-size="10.5" font-weight="bold" fill="#EDF4FA" letter-spacing="1.2">QUAMARABRAR.XYZ</text>
+</svg>
