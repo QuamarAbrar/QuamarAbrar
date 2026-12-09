@@ -48,7 +48,7 @@
     <text x="-182" y="114" transform="rotate(-90 -182 114)" class="mono" font-size="10" fill="#8A8D96" letter-spacing="2">01 // LIREONS.COM</text>
     <text x="-148" y="-84" class="mono" font-size="11" fill="#D9482B" letter-spacing="1.4">01 · FLAGSHIP VENTURE</text>
     <text x="-148" y="-36" class="display" font-weight="900" font-size="44" fill="#F2EFE8">LIREONS</text>
-    <text x="-148" y="-8" class="serif" font-size="20" fill="#E8A87C">Founding Member &amp; Design Engineer</text>
+    <text x="-148" y="-8" class="serif" font-size="15" fill="#E8A87C">Founding Member &amp; Design Engineer</text>
     <line x1="-148" y1="14" x2="108" y2="14" stroke="#3A3D45" stroke-width="1"/>
     <text x="-148" y="46" class="mono" font-size="12" fill="#F2EFE8">Direct Razorpay Checkout</text>
     <text x="-148" y="72" class="mono" font-size="12" fill="#F2EFE8">Custom Domains + Auto SSL</text>
