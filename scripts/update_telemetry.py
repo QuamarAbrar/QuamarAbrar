@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Fetch live @QuamarAbrar telemetry from GitHub API and render Midnight Luxe / Atelier SVGs."""
+"""Fetch live @QuamarAbrar telemetry from GitHub API and render unboxed editorial SVGs."""
 import json
 import os
 import urllib.request
@@ -12,27 +12,27 @@ ASSETS_DIR = Path(__file__).resolve().parent.parent / "assets"
 
 THEMES = {
     "dark": {
-        "card": "#14141C",
+        "bg": "#0D0D12",
         "ink": "#FAF8F5",
         "ink_muted": "#9A9AA6",
-        "border": "#2A2834",
+        "hairline": "#25242E",
         "accent": "#C9A84C",
         "secondary": "#E07A5F",
         "bar_muted": "#454354",
     },
     "light": {
-        "card": "#F4F1EB",
+        "bg": "#EAE6DF",
         "ink": "#1C1B1A",
         "ink_muted": "#6F6A63",
-        "border": "#D6D0C6",
+        "hairline": "#D0C9BE",
         "accent": "#A84B2B",
-        "secondary": "#9E7B2F",
+        "secondary": "#8C6D23",
         "bar_muted": "#B8B1A6",
     },
 }
 
 FONT_MONO = "'IBM Plex Mono', 'JetBrains Mono', ui-monospace, monospace"
-FONT_SANS = "'Plus Jakarta Sans', 'Manrope', 'Neue Haas Grotesk', system-ui, -apple-system, sans-serif"
+FONT_SERIF = "'Instrument Serif', 'Cormorant Garamond', Georgia, serif"
 
 
 def api_get(url: str) -> object:
@@ -77,12 +77,12 @@ def fetch_telemetry() -> dict:
     }
 
 
-def render_svg(t: dict[str, str], data: dict) -> str:
+def render_svg(mode: str, t: dict[str, str], data: dict) -> str:
     top_langs = data["top_langs"]
     total = sum(c for _, c in top_langs) or 1
     bar_colors = [t["accent"], t["secondary"], t["bar_muted"]]
-    bar_x = 830
-    bar_w = 330
+    bar_x = 760
+    bar_w = 380
     segments = []
     cur_x = bar_x
     for idx, (_, cnt) in enumerate(top_langs):
@@ -90,46 +90,48 @@ def render_svg(t: dict[str, str], data: dict) -> str:
         if idx == len(top_langs) - 1:
             seg_w = max(8, (bar_x + bar_w) - cur_x)
         segments.append(
-            f'<rect x="{cur_x}" y="114" width="{seg_w}" height="7" rx="3.5" fill="{bar_colors[idx % len(bar_colors)]}"/>'
+            f'<rect x="{cur_x}" y="106" width="{seg_w}" height="3" fill="{bar_colors[idx % len(bar_colors)]}"/>'
         )
         cur_x += seg_w
 
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 164" width="1200" height="164" role="img" aria-label="Live GitHub Telemetry for QuamarAbrar">
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 156" width="1200" height="156" role="img" aria-label="Live GitHub Telemetry for QuamarAbrar">
   <style>
-    .sans {{ font-family: {FONT_SANS}; }}
+    .serif {{ font-family: {FONT_SERIF}; font-variant-numeric: tabular-nums; }}
     .mono {{ font-family: {FONT_MONO}; font-variant-numeric: tabular-nums; }}
     @media (prefers-reduced-motion: reduce) {{
       animate {{ display: none; }}
     }}
   </style>
 
-  <rect width="1200" height="164" rx="18" fill="{t['card']}" stroke="{t['border']}" stroke-width="1"/>
+  <defs>
+    <filter id="grain-tel-{mode}" x="0%" y="0%" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+    </filter>
+  </defs>
 
-  <!-- Header Strip -->
-  <circle cx="36" cy="34" r="3.5" fill="{t['accent']}">
-    <animate attributeName="opacity" values="1;0.35;1" dur="2.6s" repeatCount="indefinite"/>
+  <rect width="1200" height="156" fill="{t['bg']}"/>
+  <rect width="1200" height="156" filter="url(#grain-tel-{mode})" opacity="0.035"/>
+
+  <text x="60" y="34" fill="{t['ink_muted']}" font-size="11" letter-spacing="1.6" class="mono">GITHUB TELEMETRY · SYNCED {data['synced_utc']}</text>
+  <circle cx="1136" cy="30" r="3" fill="{t['accent']}">
+    <animate attributeName="opacity" values="1;0.3;1" dur="2.8s" repeatCount="indefinite"/>
   </circle>
-  <text x="50" y="38" fill="{t['ink_muted']}" font-size="10.5" letter-spacing="1.6" class="mono">LIVE TELEMETRY · GITHUB</text>
-  <text x="1164" y="38" text-anchor="end" fill="{t['ink_muted']}" font-size="10.5" class="mono">Synced {data['synced_utc']}</text>
-  <line x1="28" y1="54" x2="1172" y2="54" stroke="{t['border']}" stroke-width="1"/>
 
-  <!-- 4 Metric Columns -->
-  <line x1="260" y1="68" x2="260" y2="142" stroke="{t['border']}" stroke-width="1"/>
-  <line x1="510" y1="68" x2="510" y2="142" stroke="{t['border']}" stroke-width="1"/>
-  <line x1="760" y1="68" x2="760" y2="142" stroke="{t['border']}" stroke-width="1"/>
+  <text x="60" y="68" fill="{t['ink_muted']}" font-size="11" class="mono">Repositories</text>
+  <text x="60" y="114" fill="{t['ink']}" font-size="44" font-style="italic" class="serif">{data['public_repos']:02d}</text>
 
-  <text x="34" y="82" fill="{t['ink_muted']}" font-size="10.5" letter-spacing="1.2" class="mono">PUBLIC REPOS</text>
-  <text x="34" y="126" fill="{t['ink']}" font-size="34" font-weight="800" class="sans">{data['public_repos']:02d}</text>
+  <text x="270" y="68" fill="{t['ink_muted']}" font-size="11" class="mono">Followers</text>
+  <text x="270" y="114" fill="{t['ink']}" font-size="44" font-style="italic" class="serif">{data['followers']:02d}</text>
 
-  <text x="294" y="82" fill="{t['ink_muted']}" font-size="10.5" letter-spacing="1.2" class="mono">FOLLOWERS</text>
-  <text x="294" y="126" fill="{t['ink']}" font-size="34" font-weight="800" class="sans">{data['followers']:02d}</text>
+  <text x="480" y="68" fill="{t['ink_muted']}" font-size="11" class="mono">Stars</text>
+  <text x="480" y="114" fill="{t['accent']}" font-size="44" font-style="italic" class="serif">{data['stars']:02d}</text>
 
-  <text x="544" y="82" fill="{t['ink_muted']}" font-size="10.5" letter-spacing="1.2" class="mono">TOTAL STARS</text>
-  <text x="544" y="126" fill="{t['accent']}" font-size="34" font-weight="800" class="sans">{data['stars']:02d}</text>
-
-  <text x="830" y="82" fill="{t['ink_muted']}" font-size="10.5" letter-spacing="1.2" class="mono">TOP LANGUAGES</text>
-  <text x="830" y="103" fill="{t['ink']}" font-size="12" class="mono">{data['lang_summary']}</text>
+  <text x="760" y="68" fill="{t['ink_muted']}" font-size="11" class="mono">Primary Languages</text>
+  <text x="760" y="92" fill="{t['ink']}" font-size="13" class="mono">{data['lang_summary']}</text>
   {''.join(segments)}
+
+  <line x1="60" y1="140" x2="1140" y2="140" stroke="{t['hairline']}" stroke-width="1"/>
 </svg>'''
 
 
@@ -137,7 +139,7 @@ def main() -> None:
     ASSETS_DIR.mkdir(parents=True, exist_ok=True)
     data = fetch_telemetry()
     for mode, theme in THEMES.items():
-        (ASSETS_DIR / f"telemetry-{mode}.svg").write_text(render_svg(theme, data), encoding="utf-8")
+        (ASSETS_DIR / f"telemetry-{mode}.svg").write_text(render_svg(mode, theme, data), encoding="utf-8")
     print(f"Telemetry SVGs updated: repos={data['public_repos']} followers={data['followers']} stars={data['stars']}")
 
 

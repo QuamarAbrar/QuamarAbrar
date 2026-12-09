@@ -1,125 +1,85 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-label="Quamar Abrar — Design Engineer and UI/UX Designer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 440" width="1200" height="440" role="img" aria-label="Quamar Abrar — Design Engineer and UI/UX Designer">
   <style>
-    .sans { font-family: 'Plus Jakarta Sans', 'Manrope', 'Neue Haas Grotesk', system-ui, -apple-system, sans-serif; }
-    .serif { font-family: 'Instrument Serif', 'Cormorant Garamond', 'Playfair Display', Georgia, serif; }
+    .sans { font-family: 'Plus Jakarta Sans', 'Manrope', system-ui, -apple-system, sans-serif; }
+    .serif { font-family: 'Instrument Serif', 'Cormorant Garamond', Georgia, serif; }
     .mono { font-family: 'IBM Plex Mono', 'JetBrains Mono', ui-monospace, monospace; font-variant-numeric: tabular-nums; }
+    .line-grow { transform-origin: top; animation: scaleLine 0.9s cubic-bezier(0.16, 1, 0.3, 1) both; }
     .rise-1 { animation: rise 0.8s cubic-bezier(0.16, 1, 0.3, 1) both; }
     .rise-2 { animation: rise 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.1s both; }
     .rise-3 { animation: rise 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.2s both; }
+    @keyframes scaleLine {
+      from { transform: scaleY(0.15); opacity: 0.96; }
+      to { transform: scaleY(1); opacity: 1; }
+    }
     @keyframes rise {
-      from { opacity: 0.96; transform: translateY(12px); }
+      from { opacity: 0.96; transform: translateY(10px); }
       to { opacity: 1; transform: translateY(0); }
     }
     @media (prefers-reduced-motion: reduce) {
-      .rise-1, .rise-2, .rise-3 { animation: none; opacity: 1; transform: none; }
+      .line-grow, .rise-1, .rise-2, .rise-3 { animation: none; opacity: 1; transform: none; }
     }
   </style>
 
   <defs>
-    <radialGradient id="ambient-glow" cx="78%" cy="35%" r="55%">
-      <stop offset="0%" stop-color="#A84B2B" stop-opacity="0.16"/>
-      <stop offset="55%" stop-color="#D8CEBE" stop-opacity="0.10"/>
-      <stop offset="100%" stop-color="#EAE6DF" stop-opacity="0"/>
-    </radialGradient>
-    <linearGradient id="card-sheen" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#A84B2B" stop-opacity="0.35"/>
-      <stop offset="45%" stop-color="#D6D0C6" stop-opacity="0.5"/>
-      <stop offset="100%" stop-color="#A84B2B" stop-opacity="0.18"/>
-    </linearGradient>
-    <linearGradient id="glint-sweep" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#A84B2B" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#A84B2B" stop-opacity="0.16"/>
-      <stop offset="100%" stop-color="#A84B2B" stop-opacity="0"/>
-    </linearGradient>
-    <clipPath id="pass-clip">
-      <rect x="852" y="96" width="256" height="272" rx="18"/>
-    </clipPath>
+    <filter id="grain-hero-light" x="0%" y="0%" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+    </filter>
+    <path id="seal-circle-light" d="M 990,220 m -92,0 a 92,92 0 1,1 184,0 a 92,92 0 1,1 -184,0"/>
   </defs>
 
-  <!-- Outer Editorial Canvas -->
-  <rect width="1200" height="420" rx="20" fill="#EAE6DF"/>
-  <rect width="1200" height="420" rx="20" fill="url(#ambient-glow)"/>
-  <rect x="1" y="1" width="1198" height="418" rx="19" fill="none" stroke="#D6D0C6" stroke-width="1"/>
+  <!-- Canvas & Analogue Grain -->
+  <rect width="1200" height="440" fill="#EAE6DF"/>
+  <rect width="1200" height="440" filter="url(#grain-hero-light)" opacity="0.035"/>
 
-  <!-- Subtle Architectural Arcs -->
-  <circle cx="980" cy="230" r="190" fill="none" stroke="#D6D0C6" stroke-width="1" stroke-dasharray="2 6" opacity="0.7"/>
-  <circle cx="980" cy="230" r="245" fill="none" stroke="#D6D0C6" stroke-width="1" opacity="0.45"/>
+  <!-- Background Watermark Typography (2.5% opacity) -->
+  <text x="58" y="340" fill="#1C1B1A" opacity="0.028" font-size="220" font-weight="800" letter-spacing="-8" class="sans">ABRAR</text>
 
-  <!-- Top Editorial Eyebrow -->
+  <!-- 5 Subtle Vertical Baseline Hairlines -->
+  <line x1="60" y1="0" x2="60" y2="440" stroke="#D0C9BE" stroke-width="1" opacity="0.55" class="line-grow"/>
+  <line x1="310" y1="0" x2="310" y2="440" stroke="#D0C9BE" stroke-width="1" opacity="0.35" class="line-grow"/>
+  <line x1="560" y1="0" x2="560" y2="440" stroke="#D0C9BE" stroke-width="1" opacity="0.35" class="line-grow"/>
+  <line x1="790" y1="0" x2="790" y2="440" stroke="#D0C9BE" stroke-width="1" opacity="0.85" class="line-grow"/>
+  <line x1="1140" y1="0" x2="1140" y2="440" stroke="#D0C9BE" stroke-width="1" opacity="0.55" class="line-grow"/>
+
+  <!-- Left 65% Editorial Column -->
   <g class="rise-1">
-    <circle cx="64" cy="58" r="4" fill="#A84B2B">
-      <animate attributeName="opacity" values="1;0.4;1" dur="2.8s" repeatCount="indefinite"/>
+    <circle cx="92" cy="64" r="3.5" fill="#A84B2B">
+      <animate attributeName="opacity" values="1;0.35;1" dur="3s" repeatCount="indefinite"/>
     </circle>
-    <circle cx="64" cy="58" r="4" fill="none" stroke="#A84B2B" stroke-width="1">
-      <animate attributeName="r" values="4;12" dur="2.8s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0.7;0" dur="2.8s" repeatCount="indefinite"/>
-    </circle>
-    <text x="80" y="62" fill="#6F6A63" font-size="11.5" letter-spacing="1.8" class="mono">BENGALURU, IN · DESIGN &amp; PRODUCT ARCHITECTURE</text>
+    <text x="108" y="68" fill="#6F6A63" font-size="12" class="mono">Bengaluru, India · 12.97° N</text>
   </g>
 
-  <!-- Main Typographic Lockup -->
   <g class="rise-2">
-    <text x="60" y="162" fill="#1C1B1A" font-size="76" font-weight="800" letter-spacing="-2.6" class="sans">Quamar Abrar</text>
-    <text x="62" y="218" fill="#A84B2B" font-size="34" font-style="italic" class="serif">Founding Design Engineer at Lireons · UI/UX Designer at PhysicsWallah</text>
-    <text x="62" y="264" fill="#6F6A63" font-size="15" class="sans">Crafting tactile digital instruments, cognitive-first information architecture, and zero-slop interfaces.</text>
+    <text x="90" y="178" fill="#1C1B1A" font-size="78" font-weight="800" letter-spacing="-2.8" class="sans">Quamar Abrar</text>
+    <text x="92" y="232" fill="#A84B2B" font-size="38" font-style="italic" class="serif">Design Engineer &amp; UI/UX Architect</text>
   </g>
 
-  <!-- Bottom Editorial Pills -->
   <g class="rise-3">
-    <line x1="62" y1="306" x2="770" y2="306" stroke="#D6D0C6" stroke-width="1"/>
+    <text x="92" y="288" fill="#6F6A63" font-size="15" class="sans">Founding Member &amp; Design Engineer at Lireons. UI/UX Designer at PhysicsWallah.</text>
+    <text x="92" y="314" fill="#6F6A63" font-size="15" class="sans">Shaping cognitive-first product flows, editorial systems, and tactile web craft.</text>
 
-    <rect x="62" y="330" width="164" height="38" rx="19" fill="#F4F1EB" stroke="#D6D0C6" stroke-width="1"/>
-    <circle cx="84" cy="349" r="3.5" fill="#A84B2B"/>
-    <text x="98" y="353" fill="#1C1B1A" font-size="12" font-weight="600" class="mono">lireons.com</text>
-
-    <rect x="242" y="330" width="196" height="38" rx="19" fill="#F4F1EB" stroke="#D6D0C6" stroke-width="1"/>
-    <circle cx="264" cy="349" r="3.5" fill="#9E7B2F"/>
-    <text x="278" y="353" fill="#1C1B1A" font-size="12" font-weight="600" class="mono">quamarabrar.xyz</text>
-
-    <rect x="454" y="330" width="182" height="38" rx="19" fill="#F4F1EB" stroke="#D6D0C6" stroke-width="1"/>
-    <circle cx="476" cy="349" r="3.5" fill="#6F6A63"/>
-    <text x="490" y="353" fill="#1C1B1A" font-size="12" font-weight="600" class="mono">MasterVisuals</text>
+    <line x1="92" y1="354" x2="740" y2="354" stroke="#D0C9BE" stroke-width="1"/>
+    <text x="92" y="388" fill="#1C1B1A" font-size="12.5" class="mono">lireons.com</text>
+    <text x="240" y="388" fill="#6F6A63" font-size="12.5" class="mono">/</text>
+    <text x="274" y="388" fill="#1C1B1A" font-size="12.5" class="mono">quamarabrar.xyz</text>
+    <text x="454" y="388" fill="#6F6A63" font-size="12.5" class="mono">/</text>
+    <text x="488" y="388" fill="#A84B2B" font-size="12.5" class="mono">MasterVisuals</text>
   </g>
 
-  <!-- Right: Floating Atelier Studio Pass -->
-  <circle cx="980" cy="34" r="4.5" fill="#F4F1EB" stroke="#A84B2B" stroke-width="1.5"/>
+  <!-- Right 35%: Rotating Circular Editorial Seal & Architectural Arch -->
   <g>
-    <animateTransform
-      attributeName="transform"
-      type="rotate"
-      values="-1.6 980 34; 1.6 980 34; -1.6 980 34"
-      keyTimes="0; 0.5; 1"
-      calcMode="spline"
-      keySplines="0.45 0.05 0.55 0.95; 0.45 0.05 0.55 0.95"
-      dur="8s"
-      repeatCount="indefinite"/>
+    <!-- Arched Focal Geometry -->
+    <path d="M 946,274 L 946,216 A 44,44 0 0,1 1034,216 L 1034,274 Z" fill="none" stroke="#D0C9BE" stroke-width="1.2"/>
+    <circle cx="990" cy="220" r="56" fill="none" stroke="#A84B2B" stroke-width="1" opacity="0.5"/>
+    <circle cx="990" cy="220" r="4" fill="#A84B2B"/>
 
-    <!-- Minimal Ribbon Lanyard -->
-    <line x1="980" y1="38" x2="980" y2="88" stroke="#A84B2B" stroke-width="2" opacity="0.8"/>
-    <rect x="968" y="84" width="24" height="12" rx="4" fill="#FAF8F3" stroke="#A84B2B" stroke-width="1.2"/>
-
-    <!-- Atelier Pass Card -->
-    <rect x="852" y="96" width="256" height="272" rx="18" fill="#F4F1EB" stroke="url(#card-sheen)" stroke-width="1.5"/>
-
-    <!-- Subtle Sweeping Specular Glint -->
-    <g clip-path="url(#pass-clip)">
-      <rect x="650" y="96" width="120" height="272" fill="url(#glint-sweep)" transform="skewX(-18)">
-        <animate attributeName="x" values="620;1220;1220" keyTimes="0;0.45;1" dur="6s" repeatCount="indefinite"/>
-      </rect>
+    <!-- Rotating Circular textPath Seal -->
+    <g>
+      <animateTransform attributeName="transform" type="rotate" from="0 990 220" to="360 990 220" dur="28s" repeatCount="indefinite"/>
+      <text fill="#6F6A63" font-size="10.5" letter-spacing="3.2" class="mono">
+        <textPath href="#seal-circle-light" startOffset="0%">• DESIGN ENGINEER • UI/UX ARCHITECT • BENGALURU •</textPath>
+      </text>
     </g>
-
-    <text x="876" y="128" fill="#A84B2B" font-size="10.5" letter-spacing="1.6" class="mono">ATELIER PASS · 2026</text>
-    <text x="1084" y="128" text-anchor="end" fill="#6F6A63" font-size="10.5" class="mono">001</text>
-    <line x1="876" y1="142" x2="1084" y2="142" stroke="#D6D0C6" stroke-width="1"/>
-
-    <!-- Arched Monogram Medallion -->
-    <rect x="926" y="160" width="108" height="114" rx="54" fill="#FAF8F3" stroke="#D6D0C6" stroke-width="1"/>
-    <circle cx="964" cy="218" r="21" fill="none" stroke="#1C1B1A" stroke-width="2.2"/>
-    <line x1="977" y1="231" x2="991" y2="245" stroke="#A84B2B" stroke-width="2.6" stroke-linecap="round"/>
-    <path d="M990,238 L1004,196 L1018,238 M995,224 H1013" fill="none" stroke="#A84B2B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
-
-    <line x1="876" y1="294" x2="1084" y2="294" stroke="#D6D0C6" stroke-width="1"/>
-    <text x="876" y="320" fill="#1C1B1A" font-size="16" font-weight="700" class="sans">Quamar Abrar</text>
-    <text x="876" y="342" fill="#6F6A63" font-size="13" font-style="italic" class="serif">Design Engineer &amp; UI/UX</text>
   </g>
 </svg>
