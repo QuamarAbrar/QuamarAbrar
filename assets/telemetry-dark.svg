@@ -13,6 +13,9 @@
     <filter id="t-shad-dark" x="-15%" y="-15%" width="135%" height="135%">
       <feDropShadow dx="5" dy="8" stdDeviation="5" flood-color="#0A0603" flood-opacity="0.55"/>
     </filter>
+    <clipPath id="osc-clip-dark">
+      <rect width="644" height="92" rx="4"/>
+    </clipPath>
   </defs>
 
   <rect width="1200" height="154" rx="12" fill="#141820"/>
@@ -34,16 +37,18 @@
 
   <g transform="translate(508, 20)" filter="url(#t-shad-dark)">
     <rect width="644" height="92" rx="4" fill="#ECE8DF"/>
-    <!-- Animated Dual Oscilloscope Wave -->
-    <path d="M0,58 Q70,30 140,58 T280,58 T420,58 T560,58 T700,58" fill="none" stroke="#D9482B" stroke-width="1.6" opacity="0.28" stroke-dasharray="120 60">
-      <animate attributeName="stroke-dashoffset" values="180;0" dur="2.2s" repeatCount="indefinite"/>
-    </path>
+    <!-- Animated Dual Oscilloscope Wave (Clipped to Container) -->
+    <g clip-path="url(#osc-clip-dark)">
+      <path d="M0,58 Q70,30 140,58 T280,58 T420,58 T560,58 T700,58" fill="none" stroke="#D9482B" stroke-width="1.6" opacity="0.28" stroke-dasharray="120 60">
+        <animate attributeName="stroke-dashoffset" values="180;0" dur="2.2s" repeatCount="indefinite"/>
+      </path>
+    </g>
     <text x="24" y="28" class="mono" font-size="10" fill="#D9482B" letter-spacing="1.4">03 // PRIMARY STACK</text>
     <text x="24" y="64" class="display" font-weight="900" font-size="22" fill="#18181A">TypeScript · Python · HTML</text>
 
     <circle cx="614" cy="24" r="3.5" fill="#D9482B">
       <animate attributeName="opacity" values="1;0.2;1" dur="1.2s" repeatCount="indefinite"/>
     </circle>
-    <text x="602" y="28" text-anchor="end" class="mono" font-size="10" fill="#5A5852">SYNCED 2026-12-09 23:14 UTC</text>
+    <text x="602" y="28" text-anchor="end" class="mono" font-size="10" fill="#5A5852">SYNCED 2026-12-09 23:27 UTC</text>
   </g>
 </svg>

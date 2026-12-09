@@ -42,6 +42,9 @@ def render_telemetry(mode: str, repos_count: int, followers: int, top_langs: lis
     <filter id="t-shad-{mode}" x="-15%" y="-15%" width="135%" height="135%">
       <feDropShadow dx="5" dy="8" stdDeviation="5" flood-color="{shadow}" flood-opacity="0.55"/>
     </filter>
+    <clipPath id="osc-clip-{mode}">
+      <rect width="644" height="92" rx="4"/>
+    </clipPath>
   </defs>
 
   <rect width="1200" height="154" rx="12" fill="{floor}"/>
@@ -63,10 +66,12 @@ def render_telemetry(mode: str, repos_count: int, followers: int, top_langs: lis
 
   <g transform="translate(508, 20)" filter="url(#t-shad-{mode})">
     <rect width="644" height="92" rx="4" fill="{paper}"/>
-    <!-- Animated Dual Oscilloscope Wave -->
-    <path d="M0,58 Q70,30 140,58 T280,58 T420,58 T560,58 T700,58" fill="none" stroke="{accent}" stroke-width="1.6" opacity="0.28" stroke-dasharray="120 60">
-      <animate attributeName="stroke-dashoffset" values="180;0" dur="2.2s" repeatCount="indefinite"/>
-    </path>
+    <!-- Animated Dual Oscilloscope Wave (Clipped to Container) -->
+    <g clip-path="url(#osc-clip-{mode})">
+      <path d="M0,58 Q70,30 140,58 T280,58 T420,58 T560,58 T700,58" fill="none" stroke="{accent}" stroke-width="1.6" opacity="0.28" stroke-dasharray="120 60">
+        <animate attributeName="stroke-dashoffset" values="180;0" dur="2.2s" repeatCount="indefinite"/>
+      </path>
+    </g>
     <text x="24" y="28" class="mono" font-size="10" fill="{accent}" letter-spacing="1.4">03 // PRIMARY STACK</text>
     <text x="24" y="64" class="display" font-weight="900" font-size="22" fill="{ink}">{lang_str}</text>
 
