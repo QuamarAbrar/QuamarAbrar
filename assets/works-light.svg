@@ -13,10 +13,10 @@
       <stop offset="100%" stop-color="#7C4E2E"/>
     </linearGradient>
     <linearGradient id="cd-spec-l" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.65"/>
-      <stop offset="35%" stop-color="#E8436A" stop-opacity="0.55"/>
-      <stop offset="70%" stop-color="#FFBE3D" stop-opacity="0.55"/>
-      <stop offset="100%" stop-color="#2CEAA3" stop-opacity="0.65"/>
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.72"/>
+      <stop offset="35%" stop-color="#E8436A" stop-opacity="0.62"/>
+      <stop offset="70%" stop-color="#FFBE3D" stop-opacity="0.62"/>
+      <stop offset="100%" stop-color="#2CEAA3" stop-opacity="0.72"/>
     </linearGradient>
     <filter id="obj-shadow-l" x="-15%" y="-15%" width="135%" height="135%">
       <feDropShadow dx="7" dy="11" stdDeviation="7" flood-color="#2B1406" flood-opacity="0.45"/>
@@ -24,19 +24,23 @@
   </defs>
 
   <rect width="1200" height="420" rx="12" fill="url(#desk-w-l)"/>
-  <line x1="0" y1="90" x2="1200" y2="96" stroke="#5A341B" stroke-width="1" opacity="0.35"/>
-  <line x1="0" y1="210" x2="1200" y2="202" stroke="#5A341B" stroke-width="1" opacity="0.3"/>
-  <line x1="0" y1="330" x2="1200" y2="338" stroke="#5A341B" stroke-width="1" opacity="0.35"/>
+  <path d="M310,240 C380,320 410,330 460,260" fill="none" stroke="#3B200F" stroke-width="5"/>
+  <path d="M310,240 C380,320 410,330 460,260" fill="none" stroke="#2CEAA3" stroke-width="2" stroke-dasharray="28 180">
+    <animate attributeName="stroke-dashoffset" values="208;0" dur="2.2s" repeatCount="indefinite"/>
+  </path>
+  <path d="M770,250 C820,330 850,320 890,240" fill="none" stroke="#3B200F" stroke-width="5"/>
+  <path d="M770,250 C820,330 850,320 890,240" fill="none" stroke="#38BDF8" stroke-width="2" stroke-dasharray="28 180">
+    <animate attributeName="stroke-dashoffset" values="208;0" dur="2.6s" repeatCount="indefinite"/>
+  </path>
 
-  <!-- OBJECT 1: Spinning CD & Jewel Case -->
   <g transform="translate(215, 210) rotate(-4)" filter="url(#obj-shadow-l)">
     <g transform="translate(88, 0)">
       <g>
-        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="7s" repeatCount="indefinite"/>
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="4.5s" repeatCount="indefinite"/>
         <circle r="92" fill="#D5D2CA" stroke="#9B9384" stroke-width="1.5"/>
         <circle r="90" fill="url(#cd-spec-l)"/>
-        <line x1="-86" y1="0" x2="-30" y2="0" stroke="#FAF8F5" stroke-width="2" opacity="0.65"/>
-        <line x1="30" y1="0" x2="86" y2="0" stroke="#FAF8F5" stroke-width="2" opacity="0.65"/>
+        <line x1="-86" y1="0" x2="-30" y2="0" stroke="#FAF8F5" stroke-width="2.5" opacity="0.75"/>
+        <line x1="30" y1="0" x2="86" y2="0" stroke="#FAF8F5" stroke-width="2.5" opacity="0.75"/>
         <circle r="28" fill="#F2EFE8" stroke="#9B9384" stroke-width="1.2"/>
         <circle r="11" fill="#9A643D"/>
       </g>
@@ -50,58 +54,42 @@
     <text x="-108" y="16" class="mono" font-size="10.5" fill="#D5D2CA">Razorpay Checkout</text>
     <text x="-108" y="38" class="mono" font-size="10.5" fill="#D5D2CA">Custom SSL Domains</text>
     <text x="-108" y="60" class="mono" font-size="10.5" fill="#D5D2CA">In-Lesson Code Runner</text>
-    <text x="-108" y="92" class="mono" font-size="9.5" fill="#2CEAA3">SIDE A · 2026</text>
+    <circle cx="-103" cy="88" r="3.5" fill="#2CEAA3"><animate attributeName="opacity" values="1;0.2;1" dur="1.2s" repeatCount="indefinite"/></circle>
+    <text x="-93" y="92" class="mono" font-size="9.5" fill="#2CEAA3">PLAYING · 2026</text>
   </g>
 
-  <!-- OBJECT 2: Cassette Tape -->
-  <g transform="translate(612, 214) rotate(2)" filter="url(#obj-shadow-l)">
+  <g transform="translate(612, 206) rotate(2)" filter="url(#obj-shadow-l)">
     <rect x="-164" y="-102" width="328" height="204" rx="10" fill="#232A36" stroke="#4D5766" stroke-width="2"/>
     <rect x="-142" y="-82" width="284" height="114" rx="4" fill="#F2EFE8"/>
     <rect x="-142" y="-82" width="284" height="24" rx="4" fill="#D9482B"/>
     <text x="-126" y="-65" class="mono" font-weight="700" font-size="11" fill="#F2EFE8" letter-spacing="1.4">02 // PW JOB SPACE · PHYSICSWALLAH</text>
     <text x="-126" y="-26" class="display" font-weight="900" font-size="24" fill="#18181A">UI/UX &amp; IA</text>
-    <text x="-126" y="-4" class="mono" font-size="10.5" fill="#4A4842">Hick's Law Flows · HUNTER AI (10% Gate)</text>
-    <text x="-126" y="16" class="mono" font-size="10.5" fill="#4A4842">Salary-Tiered Routing · PWSkills Loop</text>
+    <text x="-126" y="-4" class="mono" font-size="10.5" fill="#4A4842">Hick's Law Flows · HUNTER AI (10%)</text>
+    <text x="-126" y="16" class="mono" font-size="10.5" fill="#4A4842">Salary-Tiered Routing · PWSkills</text>
+
+    <rect x="76" y="-22" width="5" height="16" fill="#D9482B"><animate attributeName="height" values="4;18;4" dur="0.7s" repeatCount="indefinite"/></rect>
+    <rect x="85" y="-28" width="5" height="22" fill="#D9482B"><animate attributeName="height" values="18;6;18" dur="0.55s" repeatCount="indefinite"/></rect>
+    <rect x="94" y="-24" width="5" height="18" fill="#18181A"><animate attributeName="height" values="6;20;6" dur="0.8s" repeatCount="indefinite"/></rect>
+    <rect x="103" y="-26" width="5" height="20" fill="#18181A"><animate attributeName="height" values="16;5;16" dur="0.65s" repeatCount="indefinite"/></rect>
+    <rect x="112" y="-20" width="5" height="14" fill="#D9482B"><animate attributeName="height" values="5;16;5" dur="0.9s" repeatCount="indefinite"/></rect>
 
     <rect x="-86" y="42" width="172" height="44" rx="4" fill="#14161A" stroke="#4D5766" stroke-width="1"/>
-    <g transform="translate(-48, 64)">
-      <g>
-        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="3.2s" repeatCount="indefinite"/>
-        <circle r="16" fill="#F2EFE8"/>
-        <circle r="6" fill="#14161A"/>
-        <line x1="-14" y1="0" x2="14" y2="0" stroke="#14161A" stroke-width="2"/>
-        <line x1="0" y1="-14" x2="0" y2="14" stroke="#14161A" stroke-width="2"/>
-      </g>
-    </g>
-    <g transform="translate(48, 64)">
-      <g>
-        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="3.2s" repeatCount="indefinite"/>
-        <circle r="16" fill="#F2EFE8"/>
-        <circle r="6" fill="#14161A"/>
-        <line x1="-14" y1="0" x2="14" y2="0" stroke="#14161A" stroke-width="2"/>
-        <line x1="0" y1="-14" x2="0" y2="14" stroke="#14161A" stroke-width="2"/>
-      </g>
-    </g>
-    <line x1="-32" y1="64" x2="32" y2="64" stroke="#D9482B" stroke-width="2" stroke-dasharray="10 6">
-      <animate attributeName="stroke-dashoffset" values="16;0" dur="1.2s" repeatCount="indefinite"/>
-    </line>
+    <g transform="translate(-48, 64)"><g><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="2.2s" repeatCount="indefinite"/><circle r="16" fill="#F2EFE8"/><circle r="6" fill="#14161A"/><line x1="-14" y1="0" x2="14" y2="0" stroke="#14161A" stroke-width="2"/><line x1="0" y1="-14" x2="0" y2="14" stroke="#14161A" stroke-width="2"/></g></g>
+    <g transform="translate(48, 64)"><g><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="2.2s" repeatCount="indefinite"/><circle r="16" fill="#F2EFE8"/><circle r="6" fill="#14161A"/><line x1="-14" y1="0" x2="14" y2="0" stroke="#14161A" stroke-width="2"/><line x1="0" y1="-14" x2="0" y2="14" stroke="#14161A" stroke-width="2"/></g></g>
+    <line x1="-32" y1="64" x2="32" y2="64" stroke="#D9482B" stroke-width="2.5" stroke-dasharray="10 6"><animate attributeName="stroke-dashoffset" values="16;0" dur="0.8s" repeatCount="indefinite"/></line>
   </g>
 
-  <!-- OBJECT 3: 3.5" Floppy Diskette -->
   <g transform="translate(996, 206) rotate(-3)" filter="url(#obj-shadow-l)">
     <rect x="-118" y="-122" width="236" height="244" rx="6" fill="#28303E" stroke="#4D5766" stroke-width="2"/>
-    <g>
-      <animateTransform attributeName="transform" type="translate" values="0,0; 14,0; 0,0" dur="5s" repeatCount="indefinite"/>
-      <rect x="-66" y="-122" width="122" height="74" rx="2" fill="#D5DAE2" stroke="#8C939E" stroke-width="1"/>
-      <rect x="-46" y="-108" width="28" height="48" fill="#28303E"/>
-    </g>
+    <g><animateTransform attributeName="transform" type="translate" values="0,0; 18,0; 0,0" dur="3.6s" repeatCount="indefinite"/><rect x="-66" y="-122" width="122" height="74" rx="2" fill="#D5DAE2" stroke="#8C939E" stroke-width="1"/><rect x="-46" y="-108" width="28" height="48" fill="#28303E"/></g>
     <rect x="-92" y="-14" width="184" height="122" rx="4" fill="#F2EFE8"/>
     <rect x="-92" y="-14" width="184" height="22" rx="3" fill="#38BDF8"/>
     <text x="-80" y="2" class="mono" font-weight="700" font-size="10" fill="#18181A">03 // SKILL v3.2</text>
+    <circle cx="76" cy="-3" r="3.5" fill="#D9482B"><animate attributeName="opacity" values="1;0.1;1" dur="0.6s" repeatCount="indefinite"/></circle>
     <text x="-80" y="34" class="display" font-weight="900" font-size="18" fill="#18181A">MASTERVISUALS</text>
     <line x1="-80" y1="46" x2="80" y2="46" stroke="#18181A" stroke-opacity="0.2" stroke-width="1"/>
     <text x="-80" y="66" class="mono" font-size="10" fill="#3A3834">24 Awwwards Studies</text>
     <text x="-80" y="84" class="mono" font-size="10" fill="#3A3834">80-Rule Slop Linter</text>
-    <text x="-80" y="100" class="mono" font-size="9.5" fill="#D9482B">1.44 MB · MIT</text>
+    <text x="-80" y="100" class="mono" font-size="9.5" fill="#D9482B">READING // 1.44 MB</text>
   </g>
 </svg>
