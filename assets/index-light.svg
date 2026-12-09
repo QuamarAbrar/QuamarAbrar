@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="Selected Systems Index: Lireons, MasterVisuals, and PW Scout">
+  <style>
+    .sans { font-family: 'Plus Jakarta Sans', 'Neue Haas Grotesk', 'Manrope', system-ui, -apple-system, sans-serif; }
+    .mono { font-family: 'IBM Plex Mono', 'JetBrains Mono', ui-monospace, monospace; font-variant-numeric: tabular-nums; }
+    .settle { animation: settle 0.8s cubic-bezier(0.16, 1, 0.3, 1) both; }
+    @keyframes settle {
+      from { opacity: 0.96; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .settle { animation: none; opacity: 1; transform: none; }
+    }
+  </style>
+
+  <rect width="1200" height="340" fill="#F7F6F2"/>
+
+  <!-- Column Headers -->
+  <text x="48" y="38" fill="#6E6B64" font-size="11" letter-spacing="1.6" class="mono">YEAR</text>
+  <text x="168" y="38" fill="#6E6B64" font-size="11" letter-spacing="1.6" class="mono">SYSTEM</text>
+  <text x="396" y="38" fill="#6E6B64" font-size="11" letter-spacing="1.6" class="mono">ROLE &amp; SCOPE</text>
+  <text x="1152" y="38" text-anchor="end" fill="#6E6B64" font-size="11" letter-spacing="1.6" class="mono">LINK</text>
+  <line x1="48" y1="54" x2="1152" y2="54" stroke="#E2DFD7" stroke-width="1"/>
+
+  <!-- Row 01: Lireons -->
+  <g class="settle">
+    <text x="48" y="106" fill="#6E6B64" font-size="13" class="mono">2026</text>
+    <text x="168" y="106" fill="#181817" font-size="18" font-weight="600" letter-spacing="-0.3" class="sans">Lireons</text>
+    <text x="396" y="106" fill="#6E6B64" font-size="14" class="sans">Founding Member — Creator commerce, Razorpay settlement, edge SSL &amp; code sandboxes</text>
+    <text x="1152" y="106" text-anchor="end" fill="#8C734B" font-size="12.5" class="mono">lireons.com</text>
+  </g>
+  <line x1="48" y1="142" x2="1152" y2="142" stroke="#E2DFD7" stroke-width="1"/>
+
+  <!-- Row 02: MasterVisuals -->
+  <g class="settle">
+    <text x="48" y="194" fill="#6E6B64" font-size="13" class="mono">2026</text>
+    <text x="168" y="194" fill="#181817" font-size="18" font-weight="600" letter-spacing="-0.3" class="sans">MasterVisuals</text>
+    <text x="396" y="194" fill="#6E6B64" font-size="14" class="sans">Author — Open-source AI visual design skill &amp; 80-rule anti-slop linter</text>
+    <text x="1152" y="194" text-anchor="end" fill="#8C734B" font-size="12.5" class="mono">github.com/QuamarAbrar/MasterVisuals</text>
+  </g>
+  <line x1="48" y1="230" x2="1152" y2="230" stroke="#E2DFD7" stroke-width="1"/>
+
+  <!-- Row 03: PW Scout -->
+  <g class="settle">
+    <text x="48" y="282" fill="#6E6B64" font-size="13" class="mono">2025–26</text>
+    <text x="168" y="282" fill="#181817" font-size="18" font-weight="600" letter-spacing="-0.3" class="sans">PW Scout</text>
+    <text x="396" y="282" fill="#6E6B64" font-size="14" class="sans">UI/UX &amp; IA — Cognitive-load-calibrated hiring architecture &amp; HUNTER AI assessment flows</text>
+    <text x="1152" y="282" text-anchor="end" fill="#8C734B" font-size="12.5" class="mono">pwskills.com</text>
+  </g>
+  <line x1="48" y1="318" x2="1152" y2="318" stroke="#E2DFD7" stroke-width="1"/>
+</svg>
