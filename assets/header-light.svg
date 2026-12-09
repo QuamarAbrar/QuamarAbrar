@@ -1,26 +1,48 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-label="Quamar Abrar — Design Engineer and Information Architect">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Quamar Abrar — Design Engineer and Information Architect">
   <style><![CDATA[
-    .mono { font-family: ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Menlo, monospace; }
-    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; letter-spacing: -0.03em; }
-    .serif { font-family: Georgia, 'Times New Roman', serif; font-style: italic; font-weight: 400; }
-    @keyframes settle { from { opacity: 0.96; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
-    .f1 { animation: settle 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.05s both; }
-    .f2 { animation: settle 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.15s both; }
-    @media (prefers-reduced-motion: reduce) { .f1, .f2 { animation: none !important; opacity: 1 !important; transform: none !important; } }
+    .display { font-family: 'Archivo Black', 'Clash Display', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', sans-serif; letter-spacing: -0.04em; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Plus Jakarta Sans', 'Helvetica Neue', sans-serif; letter-spacing: -0.02em; }
+    .mono { font-family: ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Menlo, monospace; font-variant-numeric: tabular-nums; }
+    @keyframes settle { from { opacity: 0.96; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+    .r1 { animation: settle 0.7s cubic-bezier(0.16, 1, 0.3, 1) both; }
+    .r2 { animation: settle 0.7s cubic-bezier(0.16, 1, 0.3, 1) 0.08s both; }
+    @media (prefers-reduced-motion: reduce) { .r1, .r2 { animation: none !important; opacity: 1 !important; transform: none !important; } }
   ]]></style>
-  <rect width="1200" height="280" fill="#F7F6F2"/>
-  <line x1="0" y1="0.5" x2="1200" y2="0.5" stroke="#E2DFD7"/>
-  <line x1="0" y1="54" x2="1200" y2="54" stroke="#E2DFD7"/>
-  <line x1="0" y1="279.5" x2="1200" y2="279.5" stroke="#E2DFD7"/>
 
-  <g class="f1">
-    <text x="0" y="34" class="mono" font-family="monospace" font-size="11.5" fill="#181817" letter-spacing="2">QUAMAR ABRAR</text>
-    <text x="1200" y="34" class="mono" font-family="monospace" font-size="11" fill="#6E6B64" text-anchor="end" letter-spacing="1.6">BENGALURU  •  QUAMARABRAR.XYZ</text>
+  <rect width="1200" height="320" fill="#F4F4F1"/>
+
+  <!-- Top Telemetry Ticker Strip -->
+  <line x1="0" y1="48" x2="1200" y2="48" stroke="#D5D7D0"/>
+  <circle cx="14" cy="24" r="4" fill="#4D6600">
+    <animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/>
+  </circle>
+  <text x="28" y="28" class="mono" font-size="11" fill="#111216" letter-spacing="1.4">SECTOR 01 // BENGALURU, IN</text>
+  <text x="600" y="28" text-anchor="middle" class="mono" font-size="11" fill="#5F6470" letter-spacing="1.4">DESIGN ENGINEER &amp; INFORMATION ARCHITECT</text>
+  <text x="1190" y="28" text-anchor="end" class="mono" font-size="11" fill="#4D6600" letter-spacing="1.4">QUAMARABRAR.XYZ</text>
+
+  <!-- Main Asymmetric Split -->
+  <line x1="760" y1="48" x2="760" y2="304" stroke="#D5D7D0"/>
+  <g class="r1">
+    <text x="8" y="164" class="display" font-weight="900" font-size="84" fill="#111216">QUAMAR</text>
+    <rect x="6" y="182" width="356" height="80" fill="#111216"/>
+    <text x="18" y="248" class="display" font-weight="900" font-size="80" fill="#C8F904">ABRAR.</text>
   </g>
 
-  <g class="f2">
-    <text x="0" y="132" class="sans" font-family="sans-serif" font-weight="600" font-size="40" fill="#181817">Design Engineer &amp; Information Architect —</text>
-    <text x="0" y="180" class="serif" font-family="serif" font-style="italic" font-size="42" fill="#8C734B">building calm, high-precision commerce and learning software.</text>
-    <text x="0" y="236" class="mono" font-family="monospace" font-size="12" fill="#6E6B64">Founding Member @ Lireons  •  UI/UX &amp; Frontend Systems @ PhysicsWallah  •  Author of MasterVisuals</text>
+  <g class="r2">
+    <text x="796" y="122" class="mono" font-size="11" fill="#4D6600" letter-spacing="1.6">// CURRENT_ROLES</text>
+    <text x="796" y="156" class="sans" font-weight="600" font-size="18" fill="#111216">Founding Member &amp; Design Eng</text>
+    <text x="796" y="180" class="mono" font-size="12.5" fill="#5F6470">@ Lireons (lireons.com)</text>
+
+    <line x1="796" y1="202" x2="1184" y2="202" stroke="#D5D7D0"/>
+
+    <text x="796" y="232" class="sans" font-weight="600" font-size="18" fill="#111216">UI/UX &amp; Frontend Systems</text>
+    <text x="796" y="256" class="mono" font-size="12.5" fill="#5F6470">@ PhysicsWallah (PW Scout)</text>
   </g>
+
+  <!-- Bottom Kinetic Horizon Line -->
+  <line x1="0" y1="304" x2="1200" y2="304" stroke="#D5D7D0"/>
+  <line x1="0" y1="304" x2="220" y2="304" stroke="#4D6600" stroke-width="2">
+    <animate attributeName="x1" values="0;980;0" dur="8s" repeatCount="indefinite"/>
+    <animate attributeName="x2" values="220;1200;220" dur="8s" repeatCount="indefinite"/>
+  </line>
 </svg>
