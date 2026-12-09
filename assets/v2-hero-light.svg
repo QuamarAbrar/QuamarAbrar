@@ -1,0 +1,206 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 480" width="1200" height="480" role="img" aria-label="Quamar Abrar — 90s Analog CRT Desk">
+  <style><![CDATA[
+    .display { font-family: system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; letter-spacing: -0.03em; }
+    .serif { font-family: Georgia, 'Times New Roman', serif; font-style: italic; }
+    .mono { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; font-variant-numeric: tabular-nums; }
+    @media (prefers-reduced-motion: reduce) { animate, animateTransform { display: none; } }
+  ]]></style>
+
+  <defs>
+    <linearGradient id="wall-d" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#222B38"/>
+      <stop offset="100%" stop-color="#151B24"/>
+    </linearGradient>
+    <radialGradient id="lamp-wash-d" cx="14%" cy="56%" r="42%">
+      <stop offset="0%" stop-color="#FFAE42" stop-opacity="0.48">
+        <animate attributeName="stop-opacity" values="0.38;0.56;0.38" dur="4.5s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="42%" stop-color="#E8436A" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#151B24" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="desk-wood-d" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#5C361D"/>
+      <stop offset="50%" stop-color="#754727"/>
+      <stop offset="100%" stop-color="#3E2312"/>
+    </linearGradient>
+    <linearGradient id="lava-glass" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#B8255F" stop-opacity="0.9"/>
+      <stop offset="45%" stop-color="#FF6B4A" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#9A1B4D" stop-opacity="0.9"/>
+    </linearGradient>
+    <linearGradient id="crt-glare" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FAF8F5" stop-opacity="0.16"/>
+      <stop offset="45%" stop-color="#FAF8F5" stop-opacity="0.02"/>
+      <stop offset="100%" stop-color="#18181A" stop-opacity="0.08"/>
+    </linearGradient>
+    <linearGradient id="crt-sweep-d" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#18181A" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#22D3EE" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#18181A" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="crt-scan" width="4" height="4" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="4" y2="0" stroke="#18181A" stroke-width="0.8" opacity="0.10"/>
+    </pattern>
+    <pattern id="dither-bg" width="6" height="6" patternUnits="userSpaceOnUse">
+      <rect x="0" y="0" width="2" height="2" fill="#18181A" opacity="0.10"/>
+      <rect x="3" y="3" width="2" height="2" fill="#18181A" opacity="0.06"/>
+    </pattern>
+    <clipPath id="screen-clip-d"><rect x="336" y="138" width="464" height="224" rx="8"/></clipPath>
+    <clipPath id="lava-clip-d"><polygon points="88,164 114,164 130,330 72,330"/></clipPath>
+    <filter id="shadow-soft" x="-15%" y="-15%" width="140%" height="140%">
+      <feDropShadow dx="6" dy="10" stdDeviation="6" flood-color="#0B0E14" flood-opacity="0.55"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="480" rx="12" fill="url(#wall-d)"/>
+  <rect width="1200" height="480" rx="12" fill="url(#lamp-wash-d)"/>
+
+  <!-- Wall Stars -->
+  <polygon points="154,54 157,61 164,62 159,67 160,74 154,70 148,74 149,67 144,62 151,61" fill="#C7E3A8">
+    <animate attributeName="opacity" values="0.2;0.75;0.2" dur="2.8s" repeatCount="indefinite"/>
+  </polygon>
+  <polygon points="562,38 564,43 569,44 565,47 566,52 562,49 558,52 559,47 555,44 560,43" fill="#C7E3A8">
+    <animate attributeName="opacity" values="0.65;0.2;0.65" dur="3.4s" repeatCount="indefinite"/>
+  </polygon>
+  <polygon points="1104,76 1107,83 1114,84 1109,89 1110,96 1104,92 1098,96 1099,89 1094,84 1101,83" fill="#C7E3A8">
+    <animate attributeName="opacity" values="0.25;0.8;0.25" dur="3.1s" repeatCount="indefinite"/>
+  </polygon>
+
+  <!-- Posters -->
+  <g filter="url(#shadow-soft)">
+    <rect x="208" y="24" width="168" height="206" fill="#111215"/>
+    <line x1="208" y1="136" x2="274" y2="124" stroke="#EDEAE2" stroke-width="2" stroke-dasharray="14 6">
+      <animate attributeName="stroke-dashoffset" values="20;0" dur="1.2s" repeatCount="indefinite"/>
+    </line>
+    <g>
+      <animate attributeName="opacity" values="0.72;1;0.72" dur="2.6s" repeatCount="indefinite"/>
+      <polygon points="310,118 376,104 376,109 312,122" fill="#FF3B5C"/>
+      <polygon points="312,122 376,109 376,114 314,126" fill="#FF9F1C"/>
+      <polygon points="314,126 376,114 376,119 316,130" fill="#F5E642"/>
+      <polygon points="316,130 376,119 376,124 318,134" fill="#2CEAA3"/>
+      <polygon points="318,134 376,124 376,129 320,138" fill="#38BDF8"/>
+      <polygon points="320,138 376,129 376,134 322,142" fill="#A855F7"/>
+    </g>
+    <polygon points="292,88 262,144 322,144" fill="#111215" stroke="#EDEAE2" stroke-width="1.6"/>
+  </g>
+
+  <g filter="url(#shadow-soft)">
+    <rect x="598" y="20" width="160" height="196" fill="#ECE7DC"/>
+    <polygon points="678,36 620,148 736,148" fill="#D9482B" opacity="0.9"/>
+    <text x="678" y="176" text-anchor="middle" class="display" font-weight="700" font-size="16" fill="#18181A">DESIGN</text>
+    <text x="678" y="196" text-anchor="middle" class="mono" font-size="9.5" fill="#5A5852">SYSTEMS // 2026</text>
+  </g>
+
+  <g filter="url(#shadow-soft)">
+    <rect x="862" y="34" width="144" height="176" fill="#E5E1D8"/>
+    <text x="876" y="60" class="display" font-weight="700" font-size="14" fill="#18181A">90s ZINE</text>
+    <line x1="876" y1="70" x2="992" y2="70" stroke="#18181A" stroke-width="1.5"/>
+    <rect x="876" y="82" width="116" height="92" fill="#2B303A"/>
+    <circle cx="934" cy="128" r="28" fill="none" stroke="#E5E1D8" stroke-width="1.5" stroke-dasharray="6 4">
+      <animateTransform attributeName="transform" type="rotate" from="0 934 128" to="360 934 128" dur="12s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- Desk -->
+  <polygon points="0,378 1200,378 1200,480 0,480" fill="url(#desk-wood-d)"/>
+  <line x1="0" y1="378" x2="1200" y2="378" stroke="#8C5832" stroke-width="2"/>
+  <ellipse cx="580" cy="408" rx="280" ry="18" fill="#1B0E06" opacity="0.65"/>
+  <ellipse cx="950" cy="396" rx="130" ry="12" fill="#1B0E06" opacity="0.55"/>
+  <ellipse cx="101" cy="406" rx="54" ry="10" fill="#1B0E06" opacity="0.6"/>
+
+  <!-- PC Tower -->
+  <g filter="url(#shadow-soft)">
+    <polygon points="846,184 878,194 878,384 846,392" fill="#A69D8D"/>
+    <rect x="878" y="194" width="136" height="190" rx="3" fill="#CFC8B8" stroke="#9B9384" stroke-width="1.5"/>
+    <rect x="892" y="212" width="108" height="22" fill="#BEB6A6" stroke="#9B9384" stroke-width="1"/>
+    <rect x="892" y="242" width="108" height="22" fill="#BEB6A6" stroke="#9B9384" stroke-width="1"/>
+    <rect x="902" y="278" width="88" height="8" fill="#8C8476"/>
+    <circle cx="984" cy="346" r="4" fill="#57C96B">
+      <animate attributeName="opacity" values="1;0.3;1" dur="1.8s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- 3D CRT Monitor -->
+  <g filter="url(#shadow-soft)">
+    <polygon points="282,114 316,102 316,384 282,366" fill="#A39B8B"/>
+    <path d="M476,384 L646,384 L668,408 L454,408 Z" fill="#9E9686"/>
+    <rect x="312" y="102" width="516" height="286" rx="10" fill="#D5CEBE" stroke="#9B9384" stroke-width="2"/>
+    <rect x="330" y="130" width="476" height="240" rx="10" fill="#9C9484"/>
+    <rect x="336" y="138" width="464" height="224" rx="8" fill="#ECE8DF"/>
+    <rect x="336" y="138" width="464" height="224" rx="8" fill="url(#dither-bg)"/>
+
+    <g clip-path="url(#screen-clip-d)">
+      <path d="M240,290 Q360,210 480,290 T720,290 T960,290" fill="none" stroke="#D9482B" stroke-width="28" opacity="0.18">
+        <animateTransform attributeName="transform" type="translate" from="0 0" to="-240 0" dur="3.5s" repeatCount="indefinite"/>
+      </path>
+      <text x="356" y="162" class="mono" font-size="10.5" fill="#4A4842" letter-spacing="1.2">CH-03 // BENGALURU, IN · QUAMARABRAR.XYZ</text>
+      <line x1="356" y1="174" x2="780" y2="174" stroke="#18181A" stroke-opacity="0.22" stroke-width="1"/>
+
+      <text x="356" y="226" class="display" font-weight="800" font-size="48" fill="#18181A">QUAMAR ABRAR</text>
+      <text x="356" y="264" class="serif" font-size="20" fill="#D9482B">Design Engineer &amp; Information Architect</text>
+
+      <g transform="translate(748, 208)">
+        <g>
+          <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="6s" repeatCount="indefinite"/>
+          <polygon points="0,-20 20,0 0,20 -20,0" fill="none" stroke="#18181A" stroke-width="1.8"/>
+          <polygon points="0,-11 11,0 0,11 -11,0" fill="none" stroke="#D9482B" stroke-width="1.4"/>
+        </g>
+      </g>
+
+      <line x1="356" y1="298" x2="780" y2="298" stroke="#18181A" stroke-opacity="0.22" stroke-width="1"/>
+      <text x="356" y="328" class="mono" font-size="11.5" fill="#18181A">Founding Member @ Lireons · UI/UX @ PhysicsWallah</text>
+      <rect x="742" y="317" width="7" height="13" fill="#D9482B">
+        <animate attributeName="opacity" values="1;0;1" dur="0.9s" repeatCount="indefinite"/>
+      </rect>
+
+      <rect x="336" y="100" width="464" height="44" fill="url(#crt-sweep-d)">
+        <animate attributeName="y" values="90;368" dur="3.2s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+
+    <rect x="336" y="138" width="464" height="224" rx="8" fill="url(#crt-scan)"/>
+    <rect x="336" y="138" width="464" height="224" rx="8" fill="url(#crt-glare)"/>
+  </g>
+
+  <!-- Keyboard & Mouse -->
+  <polygon points="336,416 742,416 768,454 310,454" fill="#D5CEBE" stroke="#9B9384" stroke-width="1.5"/>
+  <ellipse cx="836" cy="436" rx="26" ry="14" fill="#D5CEBE" stroke="#9B9384" stroke-width="1.5"/>
+
+  <!-- Lava Lamp -->
+  <g filter="url(#shadow-soft)">
+    <polygon points="74,358 128,358 142,404 60,404" fill="#9A9EA6"/>
+    <polygon points="92,142 110,142 114,164 88,164" fill="#9A9EA6"/>
+    <polygon points="88,164 114,164 130,330 72,330" fill="url(#lava-glass)"/>
+    <g clip-path="url(#lava-clip-d)">
+      <ellipse cx="101" cy="294" rx="18" ry="24" fill="#FFE066" opacity="0.9">
+        <animate attributeName="cy" values="304;190;304" dur="6s" repeatCount="indefinite"/>
+      </ellipse>
+      <ellipse cx="92" cy="196" rx="11" ry="15" fill="#FF3B5C" opacity="0.88">
+        <animate attributeName="cy" values="196;288;196" dur="7.5s" repeatCount="indefinite"/>
+      </ellipse>
+      <ellipse cx="110" cy="240" rx="9" ry="12" fill="#FFB703" opacity="0.85">
+        <animate attributeName="cy" values="240;174;240" dur="5s" repeatCount="indefinite"/>
+      </ellipse>
+    </g>
+    <polygon points="72,330 130,330 128,358 74,358" fill="#8C9199"/>
+  </g>
+
+  <!-- CD Player -->
+  <g transform="translate(216, 426)">
+    <ellipse cx="0" cy="0" rx="54" ry="22" fill="#223663" stroke="#162342" stroke-width="1.5"/>
+    <g>
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="4s" repeatCount="indefinite"/>
+      <circle r="14" fill="#38BDF8" opacity="0.7"/>
+      <line x1="-14" y1="0" x2="14" y2="0" stroke="#FAF8F5" stroke-width="1.2"/>
+    </g>
+  </g>
+
+  <!-- Vine -->
+  <g>
+    <animateTransform attributeName="transform" type="rotate" values="-2 18 0; 2 18 0; -2 18 0" dur="6s" repeatCount="indefinite"/>
+    <path d="M18,0 Q28,64 14,138" fill="none" stroke="#3D5A2C" stroke-width="2.5"/>
+    <ellipse cx="26" cy="36" rx="14" ry="8" fill="#4E7338" transform="rotate(24 26 36)"/>
+    <ellipse cx="10" cy="78" rx="15" ry="9" fill="#3D5A2C" transform="rotate(-22 10 78)"/>
+    <ellipse cx="24" cy="116" rx="13" ry="7" fill="#5D8744" transform="rotate(28 24 116)"/>
+  </g>
+</svg>

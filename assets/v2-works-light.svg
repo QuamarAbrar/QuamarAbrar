@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-label="Selected Work: Lireons, PW Job Space, and MasterVisuals">
+  <style><![CDATA[
+    .display { font-family: system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; letter-spacing: -0.025em; }
+    .serif { font-family: Georgia, 'Times New Roman', serif; font-style: italic; }
+    .mono { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; font-variant-numeric: tabular-nums; }
+    @media (prefers-reduced-motion: reduce) { animate, animateTransform { display: none; } }
+  ]]></style>
+
+  <defs>
+    <linearGradient id="desk-w-d" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4A2B16"/>
+      <stop offset="55%" stop-color="#5E381E"/>
+      <stop offset="100%" stop-color="#361E0E"/>
+    </linearGradient>
+    <linearGradient id="cd-spec-d" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E8A87C" stop-opacity="0.55"/>
+      <stop offset="45%" stop-color="#D9482B" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#FFBE3D" stop-opacity="0.5"/>
+    </linearGradient>
+    <filter id="obj-shadow-d" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="6" dy="10" stdDeviation="6" flood-color="#120702" flood-opacity="0.65"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="420" rx="12" fill="url(#desk-w-d)"/>
+  <text x="48" y="46" class="mono" font-size="11" fill="#E8A87C" letter-spacing="1.6">01—03 // SELECTED SYSTEMS</text>
+  <line x1="48" y1="58" x2="1152" y2="58" stroke="#ECE8DF" stroke-opacity="0.18" stroke-width="1"/>
+
+  <path d="M510,236 C560,236 565,160 612,160" fill="none" stroke="#241308" stroke-width="4"/>
+  <path d="M510,236 C560,236 565,160 612,160" fill="none" stroke="#D9482B" stroke-width="2" stroke-dasharray="22 140">
+    <animate attributeName="stroke-dashoffset" values="162;0" dur="2.2s" repeatCount="indefinite"/>
+  </path>
+  <path d="M880,224 L880,256" fill="none" stroke="#241308" stroke-width="4"/>
+  <path d="M880,224 L880,256" fill="none" stroke="#D9482B" stroke-width="2" stroke-dasharray="14 40">
+    <animate attributeName="stroke-dashoffset" values="54;0" dur="1.4s" repeatCount="indefinite"/>
+  </path>
+
+  <!-- TIER 1: LIREONS Jewel Case + Spinning CD -->
+  <g transform="translate(248, 236)" filter="url(#obj-shadow-d)">
+    <g transform="translate(156, 0)">
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="5s" repeatCount="indefinite"/>
+        <circle r="102" fill="#D5D2CA" stroke="#9B9384" stroke-width="1.5"/>
+        <circle r="100" fill="url(#cd-spec-d)"/>
+        <line x1="-94" y1="0" x2="-32" y2="0" stroke="#FAF8F5" stroke-width="2" opacity="0.7"/>
+        <line x1="32" y1="0" x2="94" y2="0" stroke="#FAF8F5" stroke-width="2" opacity="0.7"/>
+        <circle r="30" fill="#ECE8DF" stroke="#9B9384" stroke-width="1.2"/>
+        <circle r="12" fill="#4A2B16"/>
+      </g>
+    </g>
+    <rect x="-200" y="-142" width="332" height="284" rx="4" fill="#14161A" stroke="#3A3D45" stroke-width="2"/>
+    <rect x="-200" y="-142" width="28" height="284" fill="#21242B"/>
+    <text x="-182" y="114" transform="rotate(-90 -182 114)" class="mono" font-size="10" fill="#8A8D96" letter-spacing="2">01 // LIREONS.COM</text>
+
+    <text x="-148" y="-86" class="mono" font-size="10.5" fill="#D9482B" letter-spacing="1.4">01 · FLAGSHIP VENTURE</text>
+    <text x="-148" y="-42" class="display" font-weight="700" font-size="38" fill="#ECE8DF">Lireons</text>
+    <text x="-148" y="-14" class="serif" font-size="15.5" fill="#E8A87C">Founding Member &amp; Design Engineer</text>
+    <line x1="-148" y1="10" x2="104" y2="10" stroke="#3A3D45" stroke-width="1"/>
+
+    <text x="-148" y="42" class="mono" font-size="11.5" fill="#ECE8DF">Direct Razorpay Checkout</text>
+    <text x="-148" y="68" class="mono" font-size="11.5" fill="#ECE8DF">Custom Domains + Auto SSL</text>
+    <text x="-148" y="94" class="mono" font-size="11.5" fill="#ECE8DF">In-Lesson Code Runner</text>
+    <circle cx="-143" cy="122" r="3.5" fill="#D9482B">
+      <animate attributeName="opacity" values="1;0.2;1" dur="1.4s" repeatCount="indefinite"/>
+    </circle>
+    <text x="-132" y="126" class="mono" font-size="10.5" fill="#8A8D96">LIREONS.COM  ↗</text>
+  </g>
+
+  <!-- TIER 2: PW JOB SPACE Cassette -->
+  <g transform="translate(880, 154)" filter="url(#obj-shadow-d)">
+    <rect x="-272" y="-74" width="544" height="148" rx="8" fill="#1E222A" stroke="#454A54" stroke-width="2"/>
+    <rect x="-254" y="-60" width="508" height="82" rx="4" fill="#ECE8DF"/>
+    <text x="-236" y="-36" class="mono" font-size="10.5" fill="#D9482B" letter-spacing="1.2">02 // PHYSICSWALLAH</text>
+    <text x="-236" y="-6" class="display" font-weight="700" font-size="25" fill="#18181A">PW Job Space</text>
+    <text x="-236" y="14" class="mono" font-size="10.5" fill="#4A4842">UI/UX Designer · Hick's Law IA · HUNTER AI (10% Gate)</text>
+
+    <!-- VU Meter cleanly separated from PWSKILLS -->
+    <rect x="86" y="-34" width="5" height="16" fill="#D9482B"><animate attributeName="height" values="4;20;4" dur="0.7s" repeatCount="indefinite"/></rect>
+    <rect x="95" y="-40" width="5" height="22" fill="#D9482B"><animate attributeName="height" values="18;6;18" dur="0.55s" repeatCount="indefinite"/></rect>
+    <rect x="104" y="-36" width="5" height="18" fill="#18181A"><animate attributeName="height" values="6;22;6" dur="0.8s" repeatCount="indefinite"/></rect>
+    <rect x="113" y="-38" width="5" height="20" fill="#18181A"><animate attributeName="height" values="16;5;16" dur="0.65s" repeatCount="indefinite"/></rect>
+    <text x="236" y="-26" text-anchor="end" class="mono" font-size="10" fill="#5A5852">PWSKILLS ↗</text>
+
+    <rect x="-96" y="30" width="192" height="32" rx="4" fill="#101216" stroke="#454A54" stroke-width="1"/>
+    <g transform="translate(-54, 46)">
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="2.2s" repeatCount="indefinite"/>
+        <circle r="11" fill="#ECE8DF"/><circle r="4" fill="#101216"/>
+        <line x1="-10" y1="0" x2="10" y2="0" stroke="#101216" stroke-width="1.8"/>
+      </g>
+    </g>
+    <g transform="translate(54, 46)">
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="2.2s" repeatCount="indefinite"/>
+        <circle r="11" fill="#ECE8DF"/><circle r="4" fill="#101216"/>
+        <line x1="-10" y1="0" x2="10" y2="0" stroke="#101216" stroke-width="1.8"/>
+      </g>
+    </g>
+    <line x1="-42" y1="46" x2="42" y2="46" stroke="#D9482B" stroke-width="2" stroke-dasharray="10 6">
+      <animate attributeName="stroke-dashoffset" values="16;0" dur="0.8s" repeatCount="indefinite"/>
+    </line>
+  </g>
+
+  <!-- TIER 2: MASTERVISUALS Floppy -->
+  <g transform="translate(880, 326)" filter="url(#obj-shadow-d)">
+    <rect x="-272" y="-66" width="544" height="132" rx="6" fill="#232832" stroke="#454A54" stroke-width="2"/>
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,10; 0,0" dur="3.6s" repeatCount="indefinite"/>
+      <rect x="-248" y="-66" width="96" height="86" rx="2" fill="#C7CCD4" stroke="#8C939E" stroke-width="1"/>
+      <rect x="-232" y="-52" width="32" height="58" fill="#232832"/>
+    </g>
+    <rect x="-124" y="-52" width="376" height="104" rx="4" fill="#ECE8DF"/>
+    <text x="-106" y="-28" class="mono" font-size="10.5" fill="#D9482B" letter-spacing="1.2">03 // OPEN-SOURCE SKILL v3.2</text>
+    <circle cx="234" cy="-32" r="3.5" fill="#D9482B">
+      <animate attributeName="opacity" values="1;0.15;1" dur="0.8s" repeatCount="indefinite"/>
+    </circle>
+    <text x="-106" y="4" class="display" font-weight="700" font-size="24" fill="#18181A">MasterVisuals</text>
+    <text x="-106" y="30" class="mono" font-size="10.5" fill="#4A4842">24 Awwwards Studies · OKLCH · 80-Rule Linter</text>
+    <text x="236" y="30" text-anchor="end" class="mono" font-size="10" fill="#5A5852">1.44 MB ↗</text>
+  </g>
+</svg>

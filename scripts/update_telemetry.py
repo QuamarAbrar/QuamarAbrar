@@ -29,8 +29,8 @@ def render_telemetry(mode: str, repos_count: int, followers: int, top_langs: lis
     lang_str = " · ".join(top_langs) if top_langs else "TypeScript · Python"
     return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 154" width="1200" height="154" role="img" aria-label="GitHub Telemetry Desk Edge">
   <style><![CDATA[
-    .display {{ font-family: 'Archivo Black', -apple-system, BlinkMacSystemFont, sans-serif; }}
-    .mono {{ font-family: ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Menlo, monospace; font-variant-numeric: tabular-nums; }}
+    .display {{ font-family: system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; letter-spacing: -0.025em; }}
+    .mono {{ font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; font-variant-numeric: tabular-nums; }}
     @media (prefers-reduced-motion: reduce) {{ animate, animateTransform {{ display: none; }} }}
   ]]></style>
 
@@ -51,29 +51,27 @@ def render_telemetry(mode: str, repos_count: int, followers: int, top_langs: lis
   <rect width="1200" height="132" rx="12" fill="url(#desk-t-{mode})"/>
   <line x1="0" y1="132" x2="1200" y2="132" stroke="#241207" stroke-width="3"/>
 
-  <!-- Unified Warm-Paper Phosphor Telemetry Plates (Clear Hierarchy, 60/30/10) -->
   <g transform="translate(48, 20)" filter="url(#t-shad-{mode})">
     <rect width="206" height="92" rx="4" fill="{paper}"/>
     <text x="20" y="28" class="mono" font-size="10" fill="{accent}" letter-spacing="1.4">01 // REPOSITORIES</text>
-    <text x="20" y="74" class="display" font-weight="900" font-size="40" fill="{ink}">{repos_count:02d}</text>
+    <text x="20" y="74" class="display" font-weight="700" font-size="38" fill="{ink}">{repos_count:02d}</text>
   </g>
 
   <g transform="translate(278, 20)" filter="url(#t-shad-{mode})">
     <rect width="206" height="92" rx="4" fill="{paper}"/>
     <text x="20" y="28" class="mono" font-size="10" fill="{accent}" letter-spacing="1.4">02 // FOLLOWERS</text>
-    <text x="20" y="74" class="display" font-weight="900" font-size="40" fill="{ink}">{followers:02d}</text>
+    <text x="20" y="74" class="display" font-weight="700" font-size="38" fill="{ink}">{followers:02d}</text>
   </g>
 
   <g transform="translate(508, 20)" filter="url(#t-shad-{mode})">
     <rect width="644" height="92" rx="4" fill="{paper}"/>
-    <!-- Animated Dual Oscilloscope Wave (Clipped to Container) -->
     <g clip-path="url(#osc-clip-{mode})">
       <path d="M0,58 Q70,30 140,58 T280,58 T420,58 T560,58 T700,58" fill="none" stroke="{accent}" stroke-width="1.6" opacity="0.28" stroke-dasharray="120 60">
         <animate attributeName="stroke-dashoffset" values="180;0" dur="2.2s" repeatCount="indefinite"/>
       </path>
     </g>
     <text x="24" y="28" class="mono" font-size="10" fill="{accent}" letter-spacing="1.4">03 // PRIMARY STACK</text>
-    <text x="24" y="64" class="display" font-weight="900" font-size="22" fill="{ink}">{lang_str}</text>
+    <text x="24" y="64" class="display" font-weight="700" font-size="22" fill="{ink}">{lang_str}</text>
 
     <circle cx="614" cy="24" r="3.5" fill="{accent}">
       <animate attributeName="opacity" values="1;0.2;1" dur="1.2s" repeatCount="indefinite"/>
@@ -95,7 +93,7 @@ def main() -> None:
 
     Path("assets").mkdir(exist_ok=True)
     for m in ("dark", "light"):
-        Path(f"assets/telemetry-{m}.svg").write_text(
+        Path(f"assets/v2-telemetry-{m}.svg").write_text(
             render_telemetry(m, user.get("public_repos", 0), user.get("followers", 0), top_langs, now),
             encoding="utf-8",
         )
