@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Syncs live GitHub telemetry into Kinetic Telemetry dark/light SVG strips."""
+"""Syncs live GitHub telemetry into Psychoactive-inspired atmospheric glass SVGs."""
 import json
 import os
 import urllib.request
@@ -9,7 +9,7 @@ USERNAME = os.getenv("GITHUB_USERNAME", "QuamarAbrar")
 TOKEN = os.getenv("GITHUB_TOKEN", "")
 
 def fetch_json(url):
-    req = urllib.request.Request(url, headers={"User-Agent": "QuamarAbrar-Kinetic-Telemetry"})
+    req = urllib.request.Request(url, headers={"User-Agent": "QuamarAbrar-Atmospheric-Telemetry"})
     if TOKEN:
         req.add_header("Authorization", f"Bearer {TOKEN}")
     with urllib.request.urlopen(req, timeout=15) as resp:
@@ -17,30 +17,31 @@ def fetch_json(url):
 
 def render_svg(mode, repos_count, followers, top_langs, updated_at):
     if mode == "dark":
-        bg, border, ink, muted, accent = "#090A0D", "#222530", "#F4F5F7", "#8B909E", "#C8F904"
+        bg, border, ink, muted, accent = "#070A0F", "#DCEEFF", "#EDF4FA", "#7C93A6", "#22D3EE"
+        b_op = "0.16"
     else:
-        bg, border, ink, muted, accent = "#F4F4F1", "#D5D7D0", "#111216", "#5F6470", "#4D6600"
+        bg, border, ink, muted, accent = "#EEF3F7", "#0E1722", "#0E1722", "#4A5E70", "#0284C7"
+        b_op = "0.14"
 
     lang_str = "  ·  ".join(top_langs) if top_langs else "TypeScript  ·  Python  ·  CSS"
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 80" width="1200" height="80" role="img" aria-label="GitHub Telemetry">
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 78" width="1200" height="78" role="img" aria-label="GitHub Telemetry">
   <style><![CDATA[
     .mono {{ font-family: ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Menlo, monospace; font-variant-numeric: tabular-nums; }}
   ]]></style>
-  <rect width="1200" height="80" fill="{bg}"/>
-  <line x1="0" y1="0.5" x2="1200" y2="0.5" stroke="{border}"/>
-  <line x1="0" y1="79.5" x2="1200" y2="79.5" stroke="{border}"/>
+  <rect width="1200" height="78" rx="12" fill="{bg}"/>
+  <rect x="1" y="1" width="1198" height="76" rx="11" fill="none" stroke="{border}" stroke-opacity="{b_op}" stroke-width="1"/>
 
-  <text x="8" y="30" class="mono" font-size="10" fill="{muted}" letter-spacing="1.6">SECTOR_01 // REPOSITORIES</text>
-  <text x="8" y="58" class="mono" font-size="17" font-weight="bold" fill="{ink}">{repos_count:02d}</text>
+  <text x="48" y="30" class="mono" font-size="10" fill="{muted}" letter-spacing="1.6">REPOSITORIES</text>
+  <text x="48" y="56" class="mono" font-size="16" font-weight="bold" fill="{ink}">{repos_count:02d}</text>
 
-  <text x="260" y="30" class="mono" font-size="10" fill="{muted}" letter-spacing="1.6">SECTOR_02 // FOLLOWERS</text>
-  <text x="260" y="58" class="mono" font-size="17" font-weight="bold" fill="{ink}">{followers:02d}</text>
+  <text x="260" y="30" class="mono" font-size="10" fill="{muted}" letter-spacing="1.6">FOLLOWERS</text>
+  <text x="260" y="56" class="mono" font-size="16" font-weight="bold" fill="{ink}">{followers:02d}</text>
 
-  <text x="490" y="30" class="mono" font-size="10" fill="{muted}" letter-spacing="1.6">SECTOR_03 // PRIMARY STACK</text>
-  <text x="490" y="58" class="mono" font-size="14" fill="{accent}">{lang_str}</text>
+  <text x="470" y="30" class="mono" font-size="10" fill="{muted}" letter-spacing="1.6">PRIMARY STACK</text>
+  <text x="470" y="56" class="mono" font-size="13.5" fill="{accent}">{lang_str}</text>
 
-  <text x="1192" y="30" class="mono" font-size="10" fill="{muted}" text-anchor="end" letter-spacing="1.6">SYNC // UTC</text>
-  <text x="1192" y="58" class="mono" font-size="13.5" fill="{ink}" text-anchor="end">{updated_at}</text>
+  <text x="1152" y="30" class="mono" font-size="10" fill="{muted}" text-anchor="end" letter-spacing="1.6">SYNC // UTC</text>
+  <text x="1152" y="56" class="mono" font-size="13" fill="{ink}" text-anchor="end">{updated_at}</text>
 </svg>"""
 
 def main():

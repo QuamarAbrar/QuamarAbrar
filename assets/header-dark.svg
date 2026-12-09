@@ -1,47 +1,139 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Quamar Abrar — Design Engineer and Information Architect">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 440" width="1200" height="440" role="img" aria-label="Quamar Abrar — Design Engineer and Information Architect">
   <style><![CDATA[
-    .display { font-family: 'Archivo Black', 'Clash Display', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', sans-serif; letter-spacing: -0.04em; }
-    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Plus Jakarta Sans', 'Helvetica Neue', sans-serif; letter-spacing: -0.02em; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Plus Jakarta Sans', 'Inter', 'Helvetica Neue', sans-serif; }
     .mono { font-family: ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Menlo, monospace; font-variant-numeric: tabular-nums; }
     @keyframes settle { from { opacity: 0.96; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
-    .r1 { animation: settle 0.7s cubic-bezier(0.16, 1, 0.3, 1) both; }
-    .r2 { animation: settle 0.7s cubic-bezier(0.16, 1, 0.3, 1) 0.08s both; }
-    @media (prefers-reduced-motion: reduce) { .r1, .r2 { animation: none !important; opacity: 1 !important; transform: none !important; } }
+    .s1 { animation: settle 0.8s cubic-bezier(0.16, 1, 0.3, 1) both; }
+    .s2 { animation: settle 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.1s both; }
+    @media (prefers-reduced-motion: reduce) { .s1, .s2 { animation: none !important; opacity: 1 !important; transform: none !important; } }
   ]]></style>
 
-  <rect width="1200" height="320" fill="#090A0D"/>
+  <defs>
+    <!-- Deep Abyssal Ground & Bioluminescent Cyan Mist -->
+    <radialGradient id="cyan-mist-r" cx="84%" cy="42%" r="48%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.34"/>
+      <stop offset="45%" stop-color="#0E4A6F" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#070A0F" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="cyan-mist-l" cx="18%" cy="18%" r="45%">
+      <stop offset="0%" stop-color="#1E40AF" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#070A0F" stop-opacity="0"/>
+    </radialGradient>
+    <!-- Spectral Iridescent Prism Window -->
+    <linearGradient id="prism-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1320"/>
+      <stop offset="50%" stop-color="#0F1F2E"/>
+      <stop offset="100%" stop-color="#090E17"/>
+    </linearGradient>
+    <radialGradient id="prism-red" cx="25%" cy="55%" r="40%">
+      <stop offset="0%" stop-color="#FF3B5C" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#FF3B5C" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="prism-green" cx="68%" cy="42%" r="42%">
+      <stop offset="0%" stop-color="#2CEAA3" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#2CEAA3" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="prism-blue" cx="48%" cy="28%" r="45%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <!-- Fine Optical Scanlines -->
+    <pattern id="scanlines-d" width="4" height="4" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="4" y2="0" stroke="#E2F1FF" stroke-width="0.6" opacity="0.045"/>
+    </pattern>
+    <clipPath id="prism-clip-d">
+      <rect x="424" y="188" width="352" height="68" rx="4"/>
+    </clipPath>
+  </defs>
 
-  <!-- Top Telemetry Ticker Strip -->
-  <line x1="0" y1="48" x2="1200" y2="48" stroke="#222530"/>
-  <circle cx="14" cy="24" r="4" fill="#C8F904">
-    <animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/>
-  </circle>
-  <text x="28" y="28" class="mono" font-size="11" fill="#F4F5F7" letter-spacing="1.4">SECTOR 01 // BENGALURU, IN</text>
-  <text x="600" y="28" text-anchor="middle" class="mono" font-size="11" fill="#8B909E" letter-spacing="1.4">DESIGN ENGINEER &amp; INFORMATION ARCHITECT</text>
-  <text x="1190" y="28" text-anchor="end" class="mono" font-size="11" fill="#C8F904" letter-spacing="1.4">QUAMARABRAR.XYZ</text>
+  <!-- Outer Canvas & Glass Frame -->
+  <rect width="1200" height="440" rx="14" fill="#070A0F"/>
+  <rect width="1200" height="440" rx="14" fill="url(#cyan-mist-r)"/>
+  <rect width="1200" height="440" rx="14" fill="url(#cyan-mist-l)"/>
+  <rect width="1200" height="440" rx="14" fill="url(#scanlines-d)"/>
+  <rect x="1" y="1" width="1198" height="438" rx="13" fill="none" stroke="#DCEEFF" stroke-opacity="0.18" stroke-width="1"/>
 
-  <!-- Main Asymmetric Split -->
-  <line x1="760" y1="48" x2="760" y2="304" stroke="#222530"/>
-  <g class="r1">
-    <text x="8" y="164" class="display" font-weight="900" font-size="84" fill="#F4F5F7">QUAMAR</text>
-    <text x="8" y="246" class="display" font-weight="900" font-size="84" fill="#C8F904">ABRAR.</text>
+  <!-- Concentric Orbital Arc & Drifting Nodes -->
+  <circle cx="600" cy="222" r="142" fill="none" stroke="#DCEEFF" stroke-opacity="0.16" stroke-width="1"/>
+  <circle cx="600" cy="222" r="198" fill="none" stroke="#22D3EE" stroke-opacity="0.09" stroke-width="1" stroke-dasharray="3 6"/>
+  <g>
+    <animateTransform attributeName="transform" type="rotate" from="0 600 222" to="360 600 222" dur="28s" repeatCount="indefinite"/>
+    <circle cx="700" cy="122" r="2.5" fill="#DCEEFF" opacity="0.8"/>
+    <circle cx="500" cy="322" r="2" fill="#22D3EE" opacity="0.65"/>
   </g>
 
-  <g class="r2">
-    <text x="796" y="122" class="mono" font-size="11" fill="#C8F904" letter-spacing="1.6">// CURRENT_ROLES</text>
-    <text x="796" y="156" class="sans" font-weight="600" font-size="18" fill="#F4F5F7">Founding Member &amp; Design Eng</text>
-    <text x="796" y="180" class="mono" font-size="12.5" fill="#8B909E">@ Lireons (lireons.com)</text>
+  <!-- Registration Crosshairs -->
+  <text x="150" y="74" class="mono" font-size="10" fill="#7C93A6" opacity="0.6">+</text>
+  <text x="272" y="74" class="mono" font-size="10" fill="#7C93A6" opacity="0.6">+</text>
+  <text x="150" y="114" class="mono" font-size="10" fill="#7C93A6" opacity="0.6">+</text>
 
-    <line x1="796" y1="202" x2="1184" y2="202" stroke="#222530"/>
-
-    <text x="796" y="232" class="sans" font-weight="600" font-size="18" fill="#F4F5F7">UI/UX &amp; Frontend Systems</text>
-    <text x="796" y="256" class="mono" font-size="12.5" fill="#8B909E">@ PhysicsWallah (PW Scout)</text>
+  <!-- Top-Left Brand Mark & Identity -->
+  <g class="s1">
+    <circle cx="48" cy="44" r="14" fill="#EDF4FA"/>
+    <path d="M42,44 A6,6 0 1,1 54,44 L51,48" fill="none" stroke="#070A0F" stroke-width="2.4" stroke-linecap="round"/>
+    <text x="148" y="88" class="mono" font-size="10.5" fill="#9FB6C8" letter-spacing="1.6">QUAMAR ABRAR®</text>
   </g>
 
-  <!-- Bottom Kinetic Horizon Line -->
-  <line x1="0" y1="304" x2="1200" y2="304" stroke="#222530"/>
-  <line x1="0" y1="304" x2="220" y2="304" stroke="#C8F904" stroke-width="2">
-    <animate attributeName="x1" values="0;980;0" dur="8s" repeatCount="indefinite"/>
-    <animate attributeName="x2" values="220;1200;220" dur="8s" repeatCount="indefinite"/>
-  </line>
+  <!-- Top-Right Role & Pill CTA -->
+  <g class="s1">
+    <text x="1032" y="74" text-anchor="end" class="mono" font-size="10.5" fill="#B8D0E0" letter-spacing="1.4">DESIGN ENGINEER &amp; INFORMATION</text>
+    <text x="1032" y="90" text-anchor="end" class="mono" font-size="10.5" fill="#B8D0E0" letter-spacing="1.4">ARCHITECT · BENGALURU, IN</text>
+    <text x="1032" y="128" text-anchor="end" class="sans" font-weight="300" font-size="40" letter-spacing="-1.4" fill="#EDF4FA">innovate</text>
+
+    <rect x="892" y="144" width="140" height="30" rx="15" fill="#0B1320" fill-opacity="0.45" stroke="#DCEEFF" stroke-opacity="0.35" stroke-width="1"/>
+    <text x="962" y="163" text-anchor="middle" class="mono" font-size="9.5" fill="#EDF4FA" letter-spacing="1.2">QUAMARABRAR.XYZ</text>
+
+    <!-- 4-dot Menu Disc -->
+    <circle cx="1136" cy="44" r="16" fill="#EDF4FA"/>
+    <circle cx="1132" cy="40" r="1.6" fill="#070A0F"/>
+    <circle cx="1140" cy="40" r="1.6" fill="#070A0F"/>
+    <circle cx="1132" cy="48" r="1.6" fill="#070A0F"/>
+    <circle cx="1140" cy="48" r="1.6" fill="#070A0F"/>
+  </g>
+
+  <!-- Center Horizontal Axis & Telemetry Coordinates -->
+  <line x1="150" y1="222" x2="416" y2="222" stroke="#DCEEFF" stroke-opacity="0.2" stroke-width="1"/>
+  <line x1="784" y1="222" x2="1032" y2="222" stroke="#DCEEFF" stroke-opacity="0.2" stroke-width="1"/>
+  <circle cx="150" cy="222" r="2.2" fill="#EDF4FA"/>
+  <circle cx="1032" cy="222" r="2.2" fill="#EDF4FA"/>
+  <text x="150" y="238" class="mono" font-size="9.5" fill="#7C93A6">12.97° N</text>
+  <text x="392" y="238" text-anchor="end" class="mono" font-size="9.5" fill="#7C93A6">LIREONS</text>
+  <text x="796" y="238" class="mono" font-size="9.5" fill="#7C93A6">PW JOB SPACE</text>
+  <text x="1032" y="238" text-anchor="end" class="mono" font-size="9.5" fill="#7C93A6">77.59° E</text>
+
+  <!-- Center Iridescent Spectral Prism Window -->
+  <g clip-path="url(#prism-clip-d)">
+    <rect x="424" y="188" width="352" height="68" fill="url(#prism-bg)"/>
+    <ellipse cx="512" cy="224" rx="130" ry="52" fill="url(#prism-red)">
+      <animate attributeName="cx" values="490;560;490" dur="7s" repeatCount="indefinite"/>
+    </ellipse>
+    <ellipse cx="676" cy="218" rx="130" ry="52" fill="url(#prism-green)">
+      <animate attributeName="cx" values="690;610;690" dur="8s" repeatCount="indefinite"/>
+    </ellipse>
+    <ellipse cx="600" cy="206" rx="140" ry="44" fill="url(#prism-blue)"/>
+  </g>
+  <rect x="424" y="188" width="352" height="68" rx="4" fill="none" stroke="#DCEEFF" stroke-opacity="0.24" stroke-width="1"/>
+  <circle cx="416" cy="182" r="2" fill="#DCEEFF" opacity="0.7"/>
+  <circle cx="784" cy="182" r="2" fill="#DCEEFF" opacity="0.7"/>
+  <circle cx="416" cy="262" r="2" fill="#DCEEFF" opacity="0.7"/>
+  <circle cx="784" cy="262" r="2" fill="#DCEEFF" opacity="0.7"/>
+
+  <!-- Center Play/Identity Pill -->
+  <rect x="572" y="206" width="56" height="32" rx="16" fill="#EDF4FA"/>
+  <polygon points="596,216 596,228 607,222" fill="#070A0F"/>
+
+  <!-- Bottom-Left Geometric Display Lockup -->
+  <g class="s2">
+    <text x="150" y="314" class="sans" font-weight="300" font-size="30" letter-spacing="-0.8" fill="#D8E8F4">Imagine</text>
+    <text x="148" y="384" class="sans" font-weight="400" font-size="82" letter-spacing="-3.4" fill="#EDF4FA">systems</text>
+  </g>
+
+  <!-- Bottom-Right Micro Constellation -->
+  <text x="974" y="348" class="mono" font-size="9" fill="#7C93A6" opacity="0.5">+</text>
+  <text x="1028" y="348" class="mono" font-size="9" fill="#7C93A6" opacity="0.5">+</text>
+  <text x="974" y="388" class="mono" font-size="9" fill="#7C93A6" opacity="0.5">+</text>
+  <text x="1028" y="388" class="mono" font-size="9" fill="#7C93A6" opacity="0.5">+</text>
+  <circle cx="998" cy="364" r="2" fill="#EDF4FA"/>
+  <circle cx="1008" cy="364" r="2" fill="#EDF4FA"/>
+  <circle cx="1003" cy="372" r="2" fill="#22D3EE"/>
 </svg>
