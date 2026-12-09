@@ -16,14 +16,14 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Generate diagnostics SVGs
+      - name: Generate telemetry SVGs
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_USERNAME: QuamarAbrar
         run: python3 scripts/update_telemetry.py
-      - name: Commit updated diagnostics SVGs
+      - name: Commit updated telemetry SVGs
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/diagnostics-dark.svg assets/diagnostics-light.svg
+          git add assets/telemetry-dark.svg assets/telemetry-light.svg
           git diff --staged --quiet || (git commit -m "chore(telemetry): refresh live GitHub metrics" && git push)

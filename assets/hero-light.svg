@@ -1,51 +1,81 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 440" width="1200" height="440" role="img" aria-label="Quamar Abrar — Studio MACACO Style Hero">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 440" width="1200" height="440" role="img" aria-label="Quamar Abrar — 90s Analog CRT &amp; Prism Zine">
   <style><![CDATA[
-    .display { font-family: 'Syncopate', 'Archivo Black', -apple-system, BlinkMacSystemFont, sans-serif; }
-    .mono { font-family: 'Roboto Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace; font-variant-numeric: tabular-nums; }
+    .display { font-family: 'Archivo Black', 'Impact', -apple-system, BlinkMacSystemFont, sans-serif; letter-spacing: -0.03em; }
+    .serif { font-family: Georgia, 'Times New Roman', serif; font-style: italic; }
+    .mono { font-family: ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Menlo, monospace; font-variant-numeric: tabular-nums; }
     @keyframes settle { from { opacity: 0.96; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
-    .s1 { animation: settle 0.7s cubic-bezier(0.16, 1, 0.3, 1) both; }
+    .s1 { animation: settle 0.8s cubic-bezier(0.16, 1, 0.3, 1) both; }
     @media (prefers-reduced-motion: reduce) { .s1 { animation: none !important; opacity: 1 !important; transform: none !important; } }
   ]]></style>
 
   <defs>
-    <pattern id="hazard-l" width="44" height="44" patternUnits="userSpaceOnUse" patternTransform="rotate(35)">
-      <rect width="22" height="44" fill="#F5F000"/>
-      <rect x="22" width="22" height="44" fill="#111114"/>
+    <radialGradient id="lamp-glow-l" cx="84%" cy="55%" r="48%">
+      <stop offset="0%" stop-color="#F29F3D" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#DCE1E8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="lava-grad-l" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#E8436A"/>
+      <stop offset="55%" stop-color="#FF6B4A"/>
+      <stop offset="100%" stop-color="#FFBE3D"/>
+    </linearGradient>
+    <pattern id="crt-scan-l" width="4" height="4" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="4" y2="0" stroke="#18181A" stroke-width="0.7" opacity="0.09"/>
     </pattern>
-    <pattern id="dot-dither-l" width="6" height="6" patternUnits="userSpaceOnUse">
-      <rect x="0" y="0" width="2" height="2" fill="#111114" opacity="0.05"/>
-    </pattern>
+    <filter id="grain-l" x="0%" y="0%" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+    </filter>
   </defs>
 
-  <rect width="1200" height="440" fill="#F2F2ED"/>
-  <rect width="1200" height="440" fill="url(#dot-dither-l)"/>
-
-  <text x="40" y="38" class="display" font-weight="900" font-style="italic" font-size="16" letter-spacing="1" fill="#111114">QUAMAR</text>
-  <text x="380" y="38" class="mono" font-size="10.5" fill="#111114" letter-spacing="1.4">01 OVERVIEW</text>
-  <line x1="380" y1="45" x2="454" y2="45" stroke="#162BFF" stroke-width="2"/>
-  <text x="490" y="38" class="mono" font-size="10.5" fill="#5A5D66" letter-spacing="1.4">02 SYSTEMS</text>
-  <text x="600" y="38" class="mono" font-size="10.5" fill="#5A5D66" letter-spacing="1.4">03 TELEMETRY</text>
-  <text x="720" y="38" class="mono" font-size="10.5" fill="#5A5D66" letter-spacing="1.4">04 CONTACT</text>
-
-  <rect x="1116" y="20" width="44" height="26" fill="none" stroke="#C5C6C0" stroke-width="1"/>
-  <text x="1138" y="37" text-anchor="middle" class="mono" font-size="10" fill="#111114">BLR</text>
-
-  <text x="176" y="114" class="mono" font-size="18" fill="#B8B9B2">+</text>
-  <text x="804" y="128" class="mono" font-size="22" fill="#162BFF">+</text>
-  <text x="996" y="142" class="mono" font-size="18" fill="#B8B9B2">+</text>
-
-  <rect x="0" y="164" width="1200" height="106" fill="url(#hazard-l)"/>
+  <rect width="1200" height="440" rx="12" fill="#DCE1E8"/>
+  <rect width="1200" height="440" rx="12" fill="url(#lamp-glow-l)"/>
+  <rect width="1200" height="440" rx="12" filter="url(#grain-l)" opacity="0.035"/>
 
   <g class="s1">
-    <text x="600" y="182" text-anchor="middle" class="display" font-weight="700" font-size="28" letter-spacing="8" fill="#111114">STUDIO // PORTFOLIO</text>
-    <text x="604" y="256" text-anchor="middle" class="display" font-weight="900" font-style="italic" font-size="78" letter-spacing="2" fill="#162BFF">QUAMAR ABRAR</text>
-    <text x="598" y="252" text-anchor="middle" class="display" font-weight="900" font-style="italic" font-size="78" letter-spacing="2" fill="#F2F2ED">QUAMAR ABRAR</text>
+    <path d="M310,396 L460,396 L478,414 L292,414 Z" fill="#B5AE9E"/>
+    <rect x="284" y="412" width="202" height="10" fill="#C9C2B2"/>
+    <rect x="48" y="40" width="676" height="358" rx="10" fill="#DDD7C8" stroke="#A79F90" stroke-width="2"/>
+    <rect x="76" y="68" width="620" height="290" rx="6" fill="#A69E8F"/>
+    <rect x="82" y="74" width="608" height="278" rx="4" fill="#F2EFE8"/>
+    <rect x="82" y="74" width="608" height="278" rx="4" fill="url(#crt-scan-l)"/>
+
+    <text x="108" y="106" class="mono" font-size="11" fill="#5A5852" letter-spacing="1.4">CH-03 // BENGALURU, IN · QUAMARABRAR.XYZ</text>
+    <line x1="108" y1="118" x2="664" y2="118" stroke="#18181A" stroke-opacity="0.18" stroke-width="1"/>
+
+    <text x="106" y="196" class="display" font-weight="900" font-size="74" fill="#18181A">QUAMAR</text>
+    <text x="106" y="264" class="display" font-weight="900" font-size="74" fill="#18181A">ABRAR</text>
+    <text x="394" y="256" class="serif" font-size="30" fill="#D9482B">Design Engineer</text>
+
+    <line x1="108" y1="292" x2="664" y2="292" stroke="#18181A" stroke-opacity="0.18" stroke-width="1"/>
+    <text x="108" y="320" class="mono" font-size="12.5" fill="#18181A">Founding Member @ Lireons  ·  UI/UX Designer @ PhysicsWallah</text>
+
+    <circle cx="620" cy="376" r="4" fill="#B5AFA2" stroke="#857E71" stroke-width="1"/>
+    <circle cx="640" cy="376" r="4" fill="#B5AFA2" stroke="#857E71" stroke-width="1"/>
+    <circle cx="660" cy="376" r="4" fill="#B5AFA2" stroke="#857E71" stroke-width="1"/>
+    <circle cx="682" cy="376" r="3.5" fill="#57C96B"/>
   </g>
 
-  <text x="600" y="314" text-anchor="middle" class="mono" font-size="17" fill="#111114">{design engineer &amp; information architect}</text>
-  <text x="600" y="338" text-anchor="middle" class="mono" font-size="13" fill="#5A5D66">{commerce infrastructure · cognitive hiring IA · anti-slop systems}</text>
+  <rect x="780" y="54" width="224" height="270" fill="#141518" stroke="#A79F90" stroke-width="1.5"/>
+  <line x1="780" y1="196" x2="866" y2="182" stroke="#EAE6DF" stroke-width="2.5"/>
+  <polygon points="914,174 1004,158 1004,164 916,178" fill="#FF3B5C"/>
+  <polygon points="916,178 1004,164 1004,170 918,182" fill="#FF9F1C"/>
+  <polygon points="918,182 1004,170 1004,176 920,186" fill="#F5E642"/>
+  <polygon points="920,186 1004,176 1004,182 922,190" fill="#2CEAA3"/>
+  <polygon points="922,190 1004,182 1004,188 924,194" fill="#38BDF8"/>
+  <polygon points="924,194 1004,188 1004,194 926,198" fill="#A855F7"/>
+  <polygon points="892,134 852,210 932,210" fill="#141518" stroke="#EAE6DF" stroke-width="1.8"/>
+  <text x="892" y="294" text-anchor="middle" class="mono" font-size="9.5" fill="#9A9EA6" letter-spacing="1.6">ANALOG // PRISM</text>
 
-  <rect x="372" y="366" width="456" height="26" fill="#111114"/>
-  <text x="600" y="383" text-anchor="middle" class="mono" font-weight="700" font-size="11" letter-spacing="1.4" fill="#F5F000">LIREONS.COM  ·  PW JOB SPACE  ·  MASTERVISUALS</text>
-  <line x1="600" y1="398" x2="600" y2="426" stroke="#162BFF" stroke-width="1"/>
+  <g transform="translate(1038, 124)">
+    <polygon points="22,250 74,250 86,290 10,290" fill="#8C9199"/>
+    <polygon points="38,14 58,14 62,38 34,38" fill="#8C9199"/>
+    <polygon points="34,38 62,38 76,220 20,220" fill="url(#lava-grad-l)" opacity="0.92"/>
+    <polygon points="20,220 76,220 74,250 22,250" fill="#7D828A"/>
+    <ellipse cx="48" cy="186" rx="14" ry="18" fill="#FFE066" opacity="0.85">
+      <animate attributeName="cy" values="186;110;186" dur="9s" repeatCount="indefinite"/>
+    </ellipse>
+    <ellipse cx="42" cy="96" rx="9" ry="12" fill="#FF3B5C" opacity="0.8">
+      <animate attributeName="cy" values="96;168;96" dur="11s" repeatCount="indefinite"/>
+    </ellipse>
+  </g>
 </svg>

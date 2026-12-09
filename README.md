@@ -1,23 +1,23 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg?v=9">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg?v=9">
-  <img alt="Quamar Abrar — Studio MACACO Style Hero" src="./assets/hero-dark.svg?v=9" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg?v=10">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg?v=10">
+  <img alt="Quamar Abrar — 90s Analog CRT and Prism Zine" src="./assets/hero-dark.svg?v=10" width="100%">
 </picture>
 
 <br/>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/diagnostics-dark.svg?v=9">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/diagnostics-light.svg?v=9">
-  <img alt="System Initialization and Live Diagnostics" src="./assets/diagnostics-dark.svg?v=9" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/works-dark.svg?v=10">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/works-light.svg?v=10">
+  <img alt="Selected Systems Tracklist: Lireons, PW Job Space, and MasterVisuals" src="./assets/works-dark.svg?v=10" width="100%">
 </picture>
 
 <br/>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/manifesto-dark.svg?v=9">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/manifesto-light.svg?v=9">
-  <img alt="Where Systems Start to End" src="./assets/manifesto-dark.svg?v=9" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/telemetry-dark.svg?v=10">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/telemetry-light.svg?v=10">
+  <img alt="GitHub Telemetry" src="./assets/telemetry-dark.svg?v=10" width="100%">
 </picture>
 
 <br/>
