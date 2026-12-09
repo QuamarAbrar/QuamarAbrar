@@ -1,23 +1,23 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg?v=11">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg?v=11">
-  <img alt="Quamar Abrar — 90s Analog CRT and Prism Zine" src="./assets/hero-dark.svg?v=11" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg?v=12">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg?v=12">
+  <img alt="Quamar Abrar — 90s Analog CRT Desk" src="./assets/hero-dark.svg?v=12" width="100%">
 </picture>
 
 <br/>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/works-dark.svg?v=11">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/works-light.svg?v=11">
-  <img alt="Selected Systems Tracklist: Lireons, PW Job Space, and MasterVisuals" src="./assets/works-dark.svg?v=11" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/works-dark.svg?v=12">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/works-light.svg?v=12">
+  <img alt="Selected Systems Tracklist: Lireons, PW Job Space, and MasterVisuals" src="./assets/works-dark.svg?v=12" width="100%">
 </picture>
 
 <br/>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/telemetry-dark.svg?v=11">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/telemetry-light.svg?v=11">
-  <img alt="GitHub Telemetry" src="./assets/telemetry-dark.svg?v=11" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/telemetry-dark.svg?v=12">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/telemetry-light.svg?v=12">
+  <img alt="GitHub Telemetry" src="./assets/telemetry-dark.svg?v=12" width="100%">
 </picture>
 
 <br/>
