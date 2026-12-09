@@ -1,23 +1,23 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg?v=8">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg?v=8">
-  <img alt="Quamar Abrar — Design Engineer and Information Architect" src="./assets/hero-dark.svg?v=8" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg?v=9">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg?v=9">
+  <img alt="Quamar Abrar — Studio MACACO Style Hero" src="./assets/hero-dark.svg?v=9" width="100%">
 </picture>
 
 <br/>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/showcase-dark.svg?v=8">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/showcase-light.svg?v=8">
-  <img alt="Quamar Abrar — Orbital Work Showcase" src="./assets/showcase-dark.svg?v=8" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/diagnostics-dark.svg?v=9">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/diagnostics-light.svg?v=9">
+  <img alt="System Initialization and Live Diagnostics" src="./assets/diagnostics-dark.svg?v=9" width="100%">
 </picture>
 
 <br/>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/connect-dark.svg?v=8">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/connect-light.svg?v=8">
-  <img alt="Connect with Quamar Abrar" src="./assets/connect-dark.svg?v=8" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/manifesto-dark.svg?v=9">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/manifesto-light.svg?v=9">
+  <img alt="Where Systems Start to End" src="./assets/manifesto-dark.svg?v=9" width="100%">
 </picture>
 
 <br/>
