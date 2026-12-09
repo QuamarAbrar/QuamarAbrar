@@ -1,86 +1,123 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="Selected Systems Tracklist">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-label="Selected Systems on 90s Oak Desk: Lireons CD, PW Job Space Cassette, MasterVisuals Floppy">
   <style><![CDATA[
-    .display { font-family: 'Archivo Black', -apple-system, BlinkMacSystemFont, sans-serif; letter-spacing: -0.02em; }
+    .display { font-family: 'Archivo Black', 'Impact', -apple-system, BlinkMacSystemFont, sans-serif; letter-spacing: -0.02em; }
+    .serif { font-family: Georgia, 'Times New Roman', serif; font-style: italic; }
     .mono { font-family: ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Menlo, monospace; font-variant-numeric: tabular-nums; }
     @media (prefers-reduced-motion: reduce) { animate, animateTransform { display: none; } }
   ]]></style>
 
   <defs>
-    <linearGradient id="cd-irid-d" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.6"/>
-      <stop offset="35%" stop-color="#E8436A" stop-opacity="0.5"/>
-      <stop offset="70%" stop-color="#FFBE3D" stop-opacity="0.5"/>
-      <stop offset="100%" stop-color="#2CEAA3" stop-opacity="0.6"/>
+    <linearGradient id="desk-w-d" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#5C361D"/>
+      <stop offset="50%" stop-color="#754727"/>
+      <stop offset="100%" stop-color="#3E2312"/>
     </linearGradient>
-    <filter id="case-shadow-d" x="-10%" y="-10%" width="125%" height="130%">
-      <feDropShadow dx="5" dy="8" stdDeviation="6" flood-color="#0B0E14" flood-opacity="0.55"/>
+    <linearGradient id="cd-spec-d" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.65"/>
+      <stop offset="35%" stop-color="#E8436A" stop-opacity="0.55"/>
+      <stop offset="70%" stop-color="#FFBE3D" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#2CEAA3" stop-opacity="0.65"/>
+    </linearGradient>
+    <filter id="obj-shadow-d" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="7" dy="11" stdDeviation="7" flood-color="#140903" flood-opacity="0.65"/>
     </filter>
-    <clipPath id="marquee-clip-d">
-      <rect x="44" y="28" width="846" height="28"/>
-    </clipPath>
+    <filter id="grain-w-d" x="0%" y="0%" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+    </filter>
   </defs>
 
-  <rect width="1200" height="340" rx="12" fill="#151B24"/>
+  <!-- Continuous Oak Desk Surface (Zero Cards) -->
+  <rect width="1200" height="420" rx="12" fill="url(#desk-w-d)"/>
+  <line x1="0" y1="90" x2="1200" y2="96" stroke="#3B200F" stroke-width="1" opacity="0.45"/>
+  <line x1="0" y1="210" x2="1200" y2="202" stroke="#3B200F" stroke-width="1" opacity="0.4"/>
+  <line x1="0" y1="330" x2="1200" y2="338" stroke="#3B200F" stroke-width="1" opacity="0.45"/>
+  <rect width="1200" height="420" rx="12" filter="url(#grain-w-d)" opacity="0.045"/>
 
-  <!-- Layered CD Jewel Case -->
-  <g filter="url(#case-shadow-d)">
-    <rect x="34" y="26" width="1140" height="296" rx="4" fill="#BEB6A6"/>
-    <rect x="24" y="18" width="1140" height="296" rx="4" fill="#ECE8DF" stroke="#9B9384" stroke-width="2"/>
+  <!-- OBJECT 1 (Left): Spinning CD & Open Jewel Case for LIREONS -->
+  <g transform="translate(215, 210) rotate(-4)" filter="url(#obj-shadow-d)">
+    <!-- Spinning Iridescent CD Protruding Right -->
+    <g transform="translate(88, 0)">
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="7s" repeatCount="indefinite"/>
+        <circle r="92" fill="#D5D2CA" stroke="#9B9384" stroke-width="1.5"/>
+        <circle r="90" fill="url(#cd-spec-d)"/>
+        <line x1="-86" y1="0" x2="-30" y2="0" stroke="#FAF8F5" stroke-width="2" opacity="0.65"/>
+        <line x1="30" y1="0" x2="86" y2="0" stroke="#FAF8F5" stroke-width="2" opacity="0.65"/>
+        <circle r="28" fill="#ECE8DF" stroke="#9B9384" stroke-width="1.2"/>
+        <circle r="11" fill="#5C361D"/>
+      </g>
+    </g>
+    <!-- Jewel Case Cover -->
+    <rect x="-148" y="-112" width="218" height="224" rx="4" fill="#14161A" stroke="#3E434D" stroke-width="2"/>
+    <rect x="-148" y="-112" width="24" height="224" fill="#232730"/>
+    <text x="-132" y="88" transform="rotate(-90 -132 88)" class="mono" font-size="9.5" fill="#9A9EA6" letter-spacing="2">01 // LIREONS.COM</text>
+    <text x="-108" y="-56" class="display" font-weight="900" font-size="30" fill="#ECE8DF">LIREONS</text>
+    <text x="-108" y="-32" class="serif" font-size="16" fill="#FF9F1C">Founding Design Eng</text>
+    <line x1="-108" y1="-12" x2="50" y2="-12" stroke="#3E434D" stroke-width="1"/>
+    <text x="-108" y="16" class="mono" font-size="10.5" fill="#C9C5BC">Razorpay Checkout</text>
+    <text x="-108" y="38" class="mono" font-size="10.5" fill="#C9C5BC">Custom SSL Domains</text>
+    <text x="-108" y="60" class="mono" font-size="10.5" fill="#C9C5BC">In-Lesson Code Runner</text>
+    <text x="-108" y="92" class="mono" font-size="9.5" fill="#2CEAA3">SIDE A · 2026</text>
   </g>
 
-  <!-- Continuous Scrolling Marquee Header -->
-  <g clip-path="url(#marquee-clip-d)">
-    <text x="56" y="48" class="mono" font-size="11" fill="#D9482B" letter-spacing="1.6">
-      <animate attributeName="x" values="56;-240;56" dur="12s" repeatCount="indefinite"/>
-      SIDE A // SELECTED SYSTEMS · LIREONS · PW JOB SPACE · MASTERVISUALS · DESIGN ENGINEERING · COGNITIVE IA
-    </text>
+  <!-- OBJECT 2 (Center): 90s Translucent Cassette Tape for PW JOB SPACE -->
+  <g transform="translate(612, 214) rotate(2)" filter="url(#obj-shadow-d)">
+    <!-- Outer Cassette Shell -->
+    <rect x="-164" y="-102" width="328" height="204" rx="10" fill="#1E242E" fill-opacity="0.92" stroke="#4D5766" stroke-width="2"/>
+    <!-- Paper Label -->
+    <rect x="-142" y="-82" width="284" height="114" rx="4" fill="#ECE8DF"/>
+    <rect x="-142" y="-82" width="284" height="24" rx="4" fill="#D9482B"/>
+    <text x="-126" y="-65" class="mono" font-weight="700" font-size="11" fill="#ECE8DF" letter-spacing="1.4">02 // PW JOB SPACE · PHYSICSWALLAH</text>
+    <text x="-126" y="-26" class="display" font-weight="900" font-size="24" fill="#18181A">UI/UX &amp; IA</text>
+    <text x="-126" y="-4" class="mono" font-size="10.5" fill="#4A4842">Hick's Law Flows · HUNTER AI (10% Gate)</text>
+    <text x="-126" y="16" class="mono" font-size="10.5" fill="#4A4842">Salary-Tiered Routing · PWSkills Loop</text>
+
+    <!-- Tape Window & Counter-Rotating Spools -->
+    <rect x="-86" y="42" width="172" height="44" rx="4" fill="#101318" stroke="#4D5766" stroke-width="1"/>
+    <!-- Left Spool -->
+    <g transform="translate(-48, 64)">
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="3.2s" repeatCount="indefinite"/>
+        <circle r="16" fill="#ECE8DF"/>
+        <circle r="6" fill="#101318"/>
+        <line x1="-14" y1="0" x2="14" y2="0" stroke="#101318" stroke-width="2"/>
+        <line x1="0" y1="-14" x2="0" y2="14" stroke="#101318" stroke-width="2"/>
+      </g>
+    </g>
+    <!-- Right Spool -->
+    <g transform="translate(48, 64)">
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="3.2s" repeatCount="indefinite"/>
+        <circle r="16" fill="#ECE8DF"/>
+        <circle r="6" fill="#101318"/>
+        <line x1="-14" y1="0" x2="14" y2="0" stroke="#101318" stroke-width="2"/>
+        <line x1="0" y1="-14" x2="0" y2="14" stroke="#101318" stroke-width="2"/>
+      </g>
+    </g>
+    <!-- Moving Tape Ribbon -->
+    <line x1="-32" y1="64" x2="32" y2="64" stroke="#D9482B" stroke-width="2" stroke-dasharray="10 6">
+      <animate attributeName="stroke-dashoffset" values="16;0" dur="1.2s" repeatCount="indefinite"/>
+    </line>
   </g>
-  <line x1="56" y1="64" x2="890" y2="64" stroke="#18181A" stroke-opacity="0.18" stroke-width="1"/>
 
-  <!-- Track 01 + Dancing VU Bars + Signal Sweep -->
-  <text x="56" y="108" class="mono" font-size="13" fill="#D9482B">01</text>
-  <text x="104" y="110" class="display" font-weight="900" font-size="24" fill="#18181A">LIREONS</text>
-  <text x="340" y="108" class="mono" font-size="12" fill="#3A3834">Founding Member &amp; Design Eng · Razorpay checkout, SSL &amp; code runner</text>
-  <text x="890" y="108" text-anchor="end" class="mono" font-size="11.5" fill="#D9482B">LIREONS.COM ↗</text>
-  <line x1="56" y1="136" x2="890" y2="136" stroke="#18181A" stroke-opacity="0.15" stroke-width="1"/>
-  <line x1="56" y1="136" x2="890" y2="136" stroke="#D9482B" stroke-width="2" stroke-dasharray="140 700">
-    <animate attributeName="stroke-dashoffset" values="840;0" dur="3.5s" repeatCount="indefinite"/>
-  </line>
-
-  <!-- Track 02 + Signal Sweep -->
-  <text x="56" y="180" class="mono" font-size="13" fill="#D9482B">02</text>
-  <text x="104" y="182" class="display" font-weight="900" font-size="24" fill="#18181A">PW JOB SPACE</text>
-  <text x="340" y="180" class="mono" font-size="12" fill="#3A3834">UI/UX Designer @ PhysicsWallah · Hick's Law IA &amp; HUNTER AI viva</text>
-  <text x="890" y="180" text-anchor="end" class="mono" font-size="11.5" fill="#5A5852">PWSKILLS.COM ↗</text>
-  <line x1="56" y1="208" x2="890" y2="208" stroke="#18181A" stroke-opacity="0.15" stroke-width="1"/>
-  <line x1="56" y1="208" x2="890" y2="208" stroke="#38BDF8" stroke-width="2" stroke-dasharray="140 700">
-    <animate attributeName="stroke-dashoffset" values="840;0" dur="4.2s" repeatCount="indefinite"/>
-  </line>
-
-  <!-- Track 03 + Signal Sweep -->
-  <text x="56" y="252" class="mono" font-size="13" fill="#D9482B">03</text>
-  <text x="104" y="254" class="display" font-weight="900" font-size="24" fill="#18181A">MASTERVISUALS</text>
-  <text x="340" y="252" class="mono" font-size="12" fill="#3A3834">Author · v3.2 AI visual design skill, 24 studies &amp; 80-rule slop linter</text>
-  <text x="890" y="252" text-anchor="end" class="mono" font-size="11.5" fill="#D9482B">SKILL v3.2 ↗</text>
-  <line x1="56" y1="280" x2="890" y2="280" stroke="#18181A" stroke-opacity="0.18" stroke-width="1"/>
-  <line x1="56" y1="280" x2="890" y2="280" stroke="#FFBE3D" stroke-width="2" stroke-dasharray="140 700">
-    <animate attributeName="stroke-dashoffset" values="840;0" dur="4.8s" repeatCount="indefinite"/>
-  </line>
-
-  <!-- Right: Dual Counter-Rotating Iridescent CD + Laser Read-Head -->
-  <g transform="translate(1030, 166)">
+  <!-- OBJECT 3 (Right): 3.5" Floppy Diskette for MASTERVISUALS -->
+  <g transform="translate(996, 206) rotate(-3)" filter="url(#obj-shadow-d)">
+    <rect x="-118" y="-122" width="236" height="244" rx="6" fill="#232A36" stroke="#3D4657" stroke-width="2"/>
+    <!-- Animated Sliding Metal Shutter -->
     <g>
-      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="6s" repeatCount="indefinite"/>
-      <circle r="102" fill="#D5D2CA" stroke="#9B9384" stroke-width="1.5"/>
-      <circle r="100" fill="url(#cd-irid-d)"/>
-      <line x1="-96" y1="0" x2="-34" y2="0" stroke="#FAF8F5" stroke-width="2" opacity="0.65"/>
-      <line x1="34" y1="0" x2="96" y2="0" stroke="#FAF8F5" stroke-width="2" opacity="0.65"/>
+      <animateTransform attributeName="transform" type="translate" values="0,0; 14,0; 0,0" dur="5s" repeatCount="indefinite"/>
+      <rect x="-66" y="-122" width="122" height="74" rx="2" fill="#C7CCD4" stroke="#8C939E" stroke-width="1"/>
+      <rect x="-46" y="-108" width="28" height="48" fill="#232A36"/>
     </g>
-    <g>
-      <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="4s" repeatCount="indefinite"/>
-      <circle r="34" fill="#ECE8DF" stroke="#9B9384" stroke-width="1.5"/>
-      <circle r="14" fill="#151B24"/>
-      <circle cx="24" cy="0" r="2.5" fill="#D9482B"/>
-    </g>
+    <!-- Floppy Handwritten Label -->
+    <rect x="-92" y="-14" width="184" height="122" rx="4" fill="#ECE8DF"/>
+    <rect x="-92" y="-14" width="184" height="22" rx="3" fill="#38BDF8"/>
+    <text x="-80" y="2" class="mono" font-weight="700" font-size="10" fill="#18181A">03 // SKILL v3.2</text>
+    <text x="-80" y="34" class="display" font-weight="900" font-size="18" fill="#18181A">MASTERVISUALS</text>
+    <line x1="-80" y1="46" x2="80" y2="46" stroke="#18181A" stroke-opacity="0.2" stroke-width="1"/>
+    <text x="-80" y="66" class="mono" font-size="10" fill="#3A3834">24 Awwwards Studies</text>
+    <text x="-80" y="84" class="mono" font-size="10" fill="#3A3834">80-Rule Slop Linter</text>
+    <text x="-80" y="100" class="mono" font-size="9.5" fill="#D9482B">1.44 MB · MIT</text>
   </g>
 </svg>
