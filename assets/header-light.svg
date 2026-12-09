@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Quamar Abrar — Design Engineer and Information Architect">
+  <style>
+    .sans { font-family: 'Plus Jakarta Sans', 'Neue Haas Grotesk', 'Manrope', system-ui, -apple-system, sans-serif; }
+    .serif { font-family: 'Instrument Serif', 'Cormorant Garamond', Georgia, serif; }
+    .mono { font-family: 'IBM Plex Mono', 'JetBrains Mono', ui-monospace, monospace; font-variant-numeric: tabular-nums; }
+    .settle-1 { animation: settle 0.8s cubic-bezier(0.16, 1, 0.3, 1) both; }
+    .settle-2 { animation: settle 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.08s both; }
+    .settle-3 { animation: settle 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.16s both; }
+    @keyframes settle {
+      from { opacity: 0.96; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .settle-1, .settle-2, .settle-3 { animation: none; opacity: 1; transform: none; }
+    }
+  </style>
+
+  <rect width="1200" height="300" fill="#F7F6F2"/>
+
+  <!-- Top Hairline Meta Strip -->
+  <g class="settle-1">
+    <text x="48" y="48" fill="#181817" font-size="12" letter-spacing="1.8" class="mono">QUAMAR ABRAR</text>
+    <text x="1152" y="48" text-anchor="end" fill="#6E6B64" font-size="11.5" letter-spacing="1.4" class="mono">BENGALURU  •  QUAMARABRAR.XYZ</text>
+    <line x1="48" y1="68" x2="1152" y2="68" stroke="#E2DFD7" stroke-width="1"/>
+  </g>
+
+  <!-- Understated Editorial Thesis -->
+  <g class="settle-2">
+    <text x="48" y="156" fill="#181817" font-size="52" font-style="italic" letter-spacing="-0.6" class="serif">Designing calm, high-precision digital products.</text>
+  </g>
+
+  <!-- Concise Two-Line Role Summary -->
+  <g class="settle-3">
+    <text x="48" y="216" fill="#6E6B64" font-size="15.5" class="sans">Design Engineer &amp; Information Architect — Founding Member at <tspan fill="#181817">Lireons</tspan>,</text>
+    <text x="48" y="242" fill="#6E6B64" font-size="15.5" class="sans">and UI/UX Designer &amp; Frontend Web Developer at <tspan fill="#181817">PhysicsWallah</tspan>.</text>
+    <line x1="48" y1="280" x2="160" y2="280" stroke="#8C734B" stroke-width="1"/>
+  </g>
+</svg>
