@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 690" role="img" aria-labelledby="title desc">
+  <title id="title">Quamar Abrar — Design Engineer and Information Architect</title>
+  <desc id="desc">A restrained dark portfolio masthead with ivory serif typography and a fine-line topographic landscape.</desc>
+  <style>
+    .serif { font-family: "Bodoni 72", Didot, "Times New Roman", Georgia, serif; }
+    .mono { font-family: "SFMono-Regular", Consolas, "Liberation Mono", monospace; font-variant-numeric: tabular-nums; }
+    @media (prefers-reduced-motion: reduce) { .draw { display: none; } }
+  </style>
+  <rect width="1200" height="690" fill="#161510"/>
+  <g fill="#E9E4D9">
+    <text x="58" y="55" class="mono" font-size="20" letter-spacing="3">QUAMAR ABRAR</text>
+    <text x="1142" y="55" text-anchor="end" class="mono" font-size="17" letter-spacing="2.4" fill="#B4AEA2">DESIGN ENGINEER  /  INFORMATION ARCHITECT</text>
+  </g>
+  <path d="M0 91H1200" stroke="#D8D1C4" stroke-opacity=".8" stroke-width="1"/>
+
+  <text x="57" y="258" class="serif" font-size="112" font-style="italic" letter-spacing="-3.2" fill="#E9E4D9">Hi, I’m Quamar.</text>
+  <g class="mono" font-size="19" letter-spacing="1.5" fill="#B4AEA2">
+    <text x="1143" y="187" text-anchor="end">FOUNDING MEMBER / LIREONS</text>
+    <text x="1143" y="224" text-anchor="end">UI/UX / PHYSICSWALLAH</text>
+    <text x="1143" y="261" text-anchor="end">BENGALURU, IN</text>
+  </g>
+
+  <!-- A quiet, original terrain line: an architectural reading of systems and paths. -->
+  <g fill="none" stroke="#D8D1C4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M0 486C79 482 104 458 172 465C237 472 270 443 328 451C398 462 414 499 480 489C546 478 571 415 648 407C736 398 777 445 843 448C909 451 944 417 1008 427C1086 439 1110 478 1200 467" stroke-width="1.7" stroke-opacity=".72"/>
+    <path d="M0 501C87 496 120 475 182 481C241 487 275 460 328 468C394 478 421 514 488 503C558 491 587 434 654 426C728 418 778 462 841 464C910 467 948 434 1008 443C1090 455 1128 493 1200 482" stroke-width="1" stroke-opacity=".43"/>
+    <path d="M0 520C77 515 129 492 184 498C248 505 280 480 332 487C403 497 431 530 494 519C562 508 597 453 660 445C730 437 782 480 844 481C914 482 955 452 1015 462C1089 474 1128 510 1200 499" stroke-width="1" stroke-opacity=".3"/>
+    <path d="M0 538C88 534 133 510 191 516C250 522 291 500 341 506C412 515 437 546 501 535C571 523 606 472 667 464C738 454 786 496 849 497C913 498 960 470 1020 478C1095 489 1135 526 1200 515" stroke-width="1" stroke-opacity=".22"/>
+    <path d="M0 477H1200" stroke-width="1" stroke-opacity=".28"/>
+    <path class="draw" d="M0 486C79 482 104 458 172 465C237 472 270 443 328 451C398 462 414 499 480 489C546 478 571 415 648 407C736 398 777 445 843 448C909 451 944 417 1008 427C1086 439 1110 478 1200 467" stroke="#E9E4D9" stroke-width="1.7" stroke-dasharray="1900" stroke-dashoffset="1900">
+      <animate attributeName="stroke-dashoffset" from="1900" to="0" dur="1.6s" fill="freeze"/>
+    </path>
+  </g>
+
+  <!-- Small drafting marks and a sparse field of light. -->
+  <g fill="#D8D1C4" opacity=".62">
+    <circle cx="145" cy="356" r="1.4"/><circle cx="337" cy="325" r="1.2"/><circle cx="558" cy="359" r="1.2"/><circle cx="795" cy="334" r="1.3"/><circle cx="1011" cy="370" r="1.2"/>
+    <circle cx="264" cy="400" r="1"/><circle cx="478" cy="392" r=".9"/><circle cx="926" cy="399" r="1"/><circle cx="1115" cy="389" r=".9"/>
+  </g>
+  <g fill="none" stroke="#D8D1C4" stroke-opacity=".56" stroke-width="1">
+    <path d="M116 476V445M116 457L106 449M116 464L126 454M116 469L105 462"/>
+    <path d="M1068 477V445M1068 457L1058 449M1068 464L1078 454M1068 470L1057 463"/>
+    <path d="M114 477H118M1066 478H1070"/>
+  </g>
+
+  <path d="M0 575H1200" stroke="#D8D1C4" stroke-opacity=".74" stroke-width="1"/>
+  <text x="58" y="626" class="mono" font-size="18" letter-spacing="1.5" fill="#B4AEA2">PRODUCTS  /  INTERFACES  /  INFORMATION</text>
+  <text x="1142" y="626" text-anchor="end" class="mono" font-size="18" letter-spacing="1.5" fill="#B4AEA2">QUAMARABRAR.XYZ</text>
+</svg>

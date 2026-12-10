@@ -1,25 +1,16 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/v2-hero-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/v2-hero-light.svg">
-  <img alt="Quamar Abrar — 90s Analog CRT Desk" src="./assets/v2-hero-dark.svg" width="100%">
-</picture>
+<!-- Profile concept preview -->
 
-<br/>
+<p align="center">
+  <img src="./assets/hero.svg" alt="Quamar Abrar, Design Engineer and Information Architect, with a fine-line topographic landscape." width="100%">
+</p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/v2-works-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/v2-works-light.svg">
-  <img alt="Selected Work: Lireons, PW Job Space, and MasterVisuals" src="./assets/v2-works-dark.svg" width="100%">
-</picture>
+<p align="center">
+  <img src="./assets/selected-work.svg" alt="Selected work: Lireons, PW Job Space at PhysicsWallah, and MasterVisuals. Lireons work includes checkout, custom domains, and an in-lesson code runner. PW Job Space includes UI/UX design and information architecture. MasterVisuals is an open-source design skill and visual quality linter." width="100%">
+</p>
 
-<br/>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/v2-telemetry-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/v2-telemetry-light.svg">
-  <img alt="GitHub Telemetry" src="./assets/v2-telemetry-dark.svg" width="100%">
-</picture>
-
-<br/>
-
-[quamarabrar.xyz](https://quamarabrar.xyz) &nbsp;&middot;&nbsp; [lireons.com](https://lireons.com) &nbsp;&middot;&nbsp; [MasterVisuals](https://github.com/QuamarAbrar/MasterVisuals) &nbsp;&middot;&nbsp; [LinkedIn](https://linkedin.com/in/quamarabrar)
+<p align="center">
+  <a href="https://quamarabrar.xyz">Personal site</a> &nbsp;·&nbsp;
+  <a href="https://lireons.com">Lireons</a> &nbsp;·&nbsp;
+  <a href="https://github.com/QuamarAbrar/MasterVisuals">MasterVisuals</a> &nbsp;·&nbsp;
+  <a href="https://linkedin.com/in/quamarabrar">LinkedIn</a>
+</p>
