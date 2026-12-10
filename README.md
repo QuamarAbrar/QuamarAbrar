@@ -1,11 +1,11 @@
 <!-- Profile concept preview -->
 
 <p align="center">
-  <img src="./assets/hero.svg" alt="Quamar Abrar, Design Engineer and Information Architect, with a fine-line topographic landscape." width="100%">
+  <img src="./assets/hero.svg" alt="Quamar Abrar’s profile: a dark editorial masthead above an illustrated ivory landscape." width="100%">
 </p>
 
 <p align="center">
-  <img src="./assets/selected-work.svg" alt="Selected work: Lireons, PW Job Space at PhysicsWallah, and MasterVisuals. Lireons work includes checkout, custom domains, and an in-lesson code runner. PW Job Space includes UI/UX design and information architecture. MasterVisuals is an open-source design skill and visual quality linter." width="100%">
+  <img src="./assets/selected-work.svg" alt="Illustrations for selected work: an open book for Lireons, an arched route and folio for PW Job Space at PhysicsWallah, and a drafting compass for MasterVisuals." width="100%">
 </p>
 
 <p align="center">
