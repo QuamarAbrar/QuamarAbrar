@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/selected-work.svg" alt="Illustrations for selected work: an open book for Lireons, an arched route and folio for PW Job Space at PhysicsWallah, and a drafting compass for MasterVisuals." width="100%">
+  <img src="./assets/selected-work.svg" alt="Three diagrams explain Lireons’ lesson, in-lesson code runner, Razorpay checkout and custom-domain publishing; PW Job Space’s focused role discovery and HUNTER AI 10% Gate; and MasterVisuals’ visual studies, OKLCH palette and 80-rule linter." width="100%">
 </p>
 
 <p align="center">
